@@ -1,57 +1,735 @@
 {
-  "updatedAt": "2026-12-12T11:51:18.962881+00:00",
-  "lastSuccessAt": "2026-12-12T11:51:18.962881+00:00",
+  "updatedAt": "2026-12-13T09:40:05.514343+00:00",
+  "lastSuccessAt": "2026-12-13T09:40:05.514343+00:00",
   "status": {
     "cu": {
       "state": "ok",
       "count": 200,
-      "checkedAt": "2026-12-12T11:51:18.962881+00:00",
+      "checkedAt": "2026-12-13T09:40:05.514343+00:00",
       "errors": []
     },
     "li": {
       "state": "ok",
       "count": 200,
-      "checkedAt": "2026-12-12T11:51:18.962881+00:00",
+      "checkedAt": "2026-12-13T09:40:05.514343+00:00",
       "errors": []
     },
     "ni": {
       "state": "ok",
-      "count": 163,
-      "checkedAt": "2026-12-12T11:51:18.962881+00:00",
+      "count": 164,
+      "checkedAt": "2026-12-13T09:40:05.514343+00:00",
       "errors": []
     },
     "mn": {
       "state": "ok",
-      "count": 119,
-      "checkedAt": "2026-12-12T11:51:18.962881+00:00",
+      "count": 104,
+      "checkedAt": "2026-12-13T09:40:05.514343+00:00",
       "errors": []
     },
     "co": {
       "state": "ok",
-      "count": 155,
-      "checkedAt": "2026-12-12T11:51:18.962881+00:00",
+      "count": 159,
+      "checkedAt": "2026-12-13T09:40:05.514343+00:00",
       "errors": []
     },
     "graphite": {
       "state": "ok",
-      "count": 155,
-      "checkedAt": "2026-12-12T11:51:18.962881+00:00",
+      "count": 160,
+      "checkedAt": "2026-12-13T09:40:05.514343+00:00",
       "errors": []
     },
     "ree": {
       "state": "ok",
-      "count": 94,
-      "checkedAt": "2026-12-12T11:51:18.962881+00:00",
+      "count": 101,
+      "checkedAt": "2026-12-13T09:40:05.514343+00:00",
       "errors": []
     },
     "lree": {
       "state": "ok",
       "count": 16,
-      "checkedAt": "2026-12-12T11:51:18.962881+00:00",
+      "checkedAt": "2026-12-13T09:40:05.514343+00:00",
       "errors": []
     }
   },
   "articles": [
+    {
+      "title": "에어컨·냉장고, 가스 대신 ‘금속’으로 돌린다… 비용 95% 낮춘 고체 냉각 기술 - ESG비즈니스리뷰",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhdnBGS29VYUw2X1RWSTF2RXNRQ0psajN1UllKQ1RNeHdqS0tuVWNtanhtX0ZPMTVid1Z4OVhTLVBST2hUaVVjZlJCWkoyVFdoUjFDMmJEcVI2YWhyZUkxQjA0UURrNGlBUXJuVkVaYkJjUTA?oc=5",
+      "source": "ESG비즈니스리뷰",
+      "pubDate": "2026-12-13T09:01:56+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "03화 중국 밖 희토류 자석 생산 시도 - 브런치",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1VktCQ0FadnV2Sk40UEg0cHJMR2ZLMmpJNEtVM0Q4QU5xWUR0WGxuc192SWZSdy1fQ2R4NnF5amxDUWZDTXdzV1gyTVJsUQ?oc=5",
+      "source": "브런치",
+      "pubDate": "2026-12-13T09:01:01+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "부품",
+          "evidence": "자석"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "M&S's £25 Chunky Cobalt Blue Scarf Is The Stylish And Easy Way To Bring Colour Into Your Winter Wardrobe - ELLE",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVVhHREk3blo1RmEzQ3FHa3pGUkVqNHhSM2swM2VBbE5DTDFtNTctYmdMUTNhZFVLb00zVndYOXFpaFdxWkt4dWt1THBaRzctZUxoRS1ZWUFOa0Jtcmdxb0FGb1h5bEk5LUVWbkJtRjRXQ2FEVHYwWU1zSThpTDhpWVYyOHZIVjN0NFV2RU0wUTJFNDF5QUZ5eHFR?oc=5",
+      "source": "ELLE",
+      "pubDate": "2026-12-13T06:42:19+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "LMEselect Aluminum 3 Month - LME LMEselect 선물 가격 - 런던금속거래소(LME) 금속 선물 가격 - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96aUJCeDZUZlBoMXhqV0FUSEJSQzEza2ZzMHYtY1ZDTkVYVkJYV0ExM1RlT3RPazFqUTNHVEpfOTZfWUJNRGp4N0tNcG5VYjQ?oc=5",
+      "source": "Shanghai Metals Market",
+      "pubDate": "2026-12-13T06:36:47+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "삼성SDI, 차세대 전기차용 각형 배터리 개발 기술로 대통령상 수상 - 웹이코노미",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSeHZSTmZ6S3NTanE5dkpYMTZ5M1ZNaC1sWm9BbW1KYlh6UUtqMnlCS1F5QXRwbW9lVTJkTkNCM3NXT2J2UzJfQmpuU0tENDIyUnctYjFZZ2NsLUxlY01UcTcyc2JTY2NCMGhEaXRSUHI4UQ?oc=5",
+      "source": "웹이코노미",
+      "pubDate": "2026-12-13T06:32:00+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "배터리"
+        },
+        {
+          "label": "EV·모터",
+          "evidence": "전기차"
+        }
+      ],
+      "stages": [
+        {
+          "label": "최종 수요",
+          "evidence": "전기차"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "[일선에서] 구리문화원, 제 궤도 언제쯤 찾나 - 일간경기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YN1VlUjFDYmhYb21hd0plcEJ4Qk1MUVdNT1AzUHRiODBKSV9pYUZ1bHNlZWhsVzNnYnJCVlJyNS1sZ0R0THYzSzFXRElibWdneVl1VDI0cGdMR2JMODRXZEpqQldBRVNw?oc=5",
+      "source": "일간경기",
+      "pubDate": "2026-12-13T06:08:51+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "음극재 빼고 수명은 늘리고…'소금 배터리'의 역발상 - 비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yWmpkUmowZ3hmNVpzN2FlZVJsTjFSMDZZQ0pKUGNVNXF5eTl6UjRYN3J0TlZfSTZjUXRndW54Z0JFQXdrT2VvbXNuTUFacFVkY2wyeUZPQ0ljLTRuR1ZZeExiZUY4STNoa1pwYw?oc=5",
+      "source": "비즈워치",
+      "pubDate": "2026-12-13T06:00:02+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "음극"
+        }
+      ],
+      "stages": [
+        {
+          "label": "소재",
+          "evidence": "음극"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "한국교통대, 전기차 배터리 소재 연구로 산업부 장관상 - 충북일보",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vSl9OODhyZ3FCMGM0S3FZZzVPa1J2VXkydU9qMzJiUWgtOUJHXzhpNF9KTnl4TXQ0Z1dLYlF6WVNGSG5UNkROMjQ2b3VxREpqS1YtWi1jcjN0cUNUM2Vpc1NR?oc=5",
+      "source": "충북일보",
+      "pubDate": "2026-12-13T05:58:17+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "배터리"
+        },
+        {
+          "label": "EV·모터",
+          "evidence": "전기차"
+        }
+      ],
+      "stages": [
+        {
+          "label": "최종 수요",
+          "evidence": "전기차"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "에코프로비엠, 니켈 제련·ESS로 수익 구조 다변화…본업 부진 속 반등 모색 - 메트로신문",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EeTdXVnVoUVhQRFdFbDEzZi11N0hVdGpqYkVza3Y3a01CRFF6Nk11N2E3LTdhOUxuNllFZXFnN1RuMzJuWXdKR0o0aVBGTHo0QjZyLVQxaXg1RHpSeWYtUw?oc=5",
+      "source": "메트로신문",
+      "pubDate": "2026-12-13T05:51:15+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "제련·정제",
+          "evidence": "제련"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Bharat's First Rare Earth Magnet Plant Starts 14 December - HinduPost",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXJqY282NnMxSEViOE45UEZkWE1YMVJ4Y2QtOWVxZzI3X1VpNm5tZUdrN3dIS0RoVmZ2eG16OUZMd0RPZ0F3Rmp1NXVJSHhvUjJneVF5aXFWWFRRVnV4S2FlVjdWSHBzc24zb0tWT0tqNXo3QUJQTnk5dTNmTEdYQWtmaGMxc0o4eVByN2RWRjc?oc=5",
+      "source": "HinduPost",
+      "pubDate": "2026-12-13T05:45:00+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "부품",
+          "evidence": "Magnet"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Alliance Nickel Discloses Director’s 47 Million Performance Rights Interest - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMU8ycFFESUg4UDY2b2piNzl6LS1FaWpndnpxR1hnUmpkd0tFazBPVGRyOUh2Ukx1dF82eEU2aXlfNVR3T3JSa1YwekRYbUFDQ2ZHN2VTYnF1SVJOakNPZmtyQlE0N2V1MUhVaTJ0LWZIVEdxUUVpaUdZOW9Fd2FPVXhFRDJCOEZ6MGM0TkVYWWxCUFBDc2szaGozcFdsR1JUYjVtbENxYmtPSjk4NWRSSHc4LWtxcEcxUVhDUmI4bEtiWFhtU1NidVZqTGhzdXY4Ui1BRUVQM21XSkxJZGxSWE9USFpHOFlpX1NF?oc=5",
+      "source": "The Globe and Mail",
+      "pubDate": "2026-12-13T03:52:35+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "김천시, 자원순환기업 새빗켐 `내고장 TOP기업` 선정 - 매일신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9STlBQZi1rdTNkWnVtNFVmM3VhSGdKc0ZyRHEwMFY1V3lGYXA3MFE3akkzdHNQbHFKZEI0clpiS1E0YTNoZ0wxaXdKWm5wZWpldEoybURleHpSQnFQcFBOVnB3?oc=5",
+      "source": "매일신문",
+      "pubDate": "2026-12-13T03:27:39+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "포스코홀딩스, 호주 리튬광산 지분 인수 완료…리튬자원 공급망 강화 기대 - 매일신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ncWNvRHBRNkFNU3FNZjhnYmhjLXhTa1N4RkcteHF5UUltS2Jtcy1RSjZmdFJ4RG92NUptaXVfSzh0OHV6dGJ6UnM5Nlh3YTkwOXZRRlo3WTN6WXRGTVRadkpn?oc=5",
+      "source": "매일신문",
+      "pubDate": "2026-12-13T03:25:46+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "광산"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "중국 “세계 희토류 90%, 우리땅에 묻혀있다”…美조사와 40%P 격차 - 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5KOC1qN1FCZl9UZDVlU05oRlV1SExEaDNuRHFEVjVsNnVzY0oxS0ZVejdwUk9BNGhzVjdXLWllaGdRNzRObnc?oc=5",
+      "source": "매일경제",
+      "pubDate": "2026-12-13T02:43:20+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "국립창원대 학생창업팀 ‘비타망간’, 창업경진대회 5개 상 수상 - 뉴스미터",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83c2xnVEUyYmNuZTN5cGFoUkZLTnFNSGFPRnhtOWdFRDhTMzZoQ2psUnN1bGd5RE0weG5tcklFSmNNbmNVVVVFN2hJSW5TRldM?oc=5",
+      "source": "뉴스미터",
+      "pubDate": "2026-12-13T02:41:56+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Two dead after two-vehicle crash on Highway 53, MHP says - WLOX",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFJ1SGhOZEhyODJDX01QODBjQlBvb2lJSGIwb0g5Y0Nmdm1sZWtLOWEwU0xPYzFjMG1pdHpvdktMV0FkOG02aDBIVnhKUGRHOXZBNm92cUgyT1REbUFOeXFyX3AzZS1KdHpjNzd0NktQZGxxMGhRR0lMVjlpdGZVODRpdGJzQW1XeWtNR1dR0gGiAUFVX3lxTE5sVi1mMWJyT3FCdVc3U1F1Mi1RSGo2ajhTcm83dlBUbi1sWTZlbUNBcmNlVVNiOXRCdC1UX1kzSkhtc1dZMWhEYXBNSjNvbXMxYzZ6S0FyZkVGMGhRcGpSNVRKdm8wT0QyM1lLUDZCTXVFNXFGUzg4RWpmWFBpWmtzUzVNbG1DbGN4c1lmRmNuVWY1dkpZbXZ5NDBnWndVVWQ1Zw?oc=5",
+      "source": "WLOX",
+      "pubDate": "2026-12-13T02:38:00+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "제련·정제",
+          "evidence": "MHP"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "국립창원대 학생창업팀 ‘비타망간’, 올해 창업경진대회 5개 상 수상 - 더쎈뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IdTB1ZFVXc0FRQVJjaVFhZ1QyWlBmQmsxekhkLXRybXhjamR0enlRTTBudFBRVTdOOVEzbkFkaVhoN1pGVEU3eGphZ2JRMlhuU3Y2RnAzS0dzQ2J5M3I2MVl3QkNTT3dK?oc=5",
+      "source": "더쎈뉴스",
+      "pubDate": "2026-12-13T02:19:31+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Tanzania’s Epanko Graphite Project Gains EU Strategic Status and Access to European Financing and Buyer Support - TanzaniaInvest",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakdxdmZwMjUybjF0NExsRHZyOWZOMFNEV1VzM09XUkwyV2N3bkdTOXFrUWkxWjRIWVhQR3hXYWN1ZjNSc0MwWjhLQ1lXQzlVTDNVTXlKOHRIVWFHMGJWR2U5cU9ZT3liYmtpUjU4c3JLSTY5dVpGSWJZdEIzN3dDNlprQl80N1Ny?oc=5",
+      "source": "TanzaniaInvest",
+      "pubDate": "2026-12-13T02:13:58+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "국립창원대 학생창업팀 ‘비타망간(VitaMn)’, 올해만 창업경진대회 5개 상 석권 - 뉴스경남",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yZ1ZMVEhudk9FTDNuN3h2cDR0aGZiUE45VzJxOExWVXAtX3BFbEpKUktRdFh2dGR1Q2NmY0MwRUFoTEtlSHhtTnJ6SGY0STVXd0NjejlxSjNJdno2akpZcDZZdXo5anND?oc=5",
+      "source": "뉴스경남",
+      "pubDate": "2026-12-13T01:54:00+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "국립창원대 학생창업팀 ‘비타망간(VitaMn)’, 올해 창업경진대회 5개 상 석권 - 브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jQkxjcHpMVkhXVnNmeWpLTW40Q1RoSGNnWmVVbWtqQnhsX2RqV3hTeFc3enlHa0RpQVcwajZyRld4MW5XdXFBcGdNREEtRmN1bnhLRUZZT21qZw?oc=5",
+      "source": "브릿지경제",
+      "pubDate": "2026-12-13T01:23:00+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Manganese value increases in Badoc, citizens express concern - Bota Sot",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXEzNTFZcExkbTI5OExQSkJTWFFkenRYMHpoaWNUR2xDdWdvZThOam94d0pCYktLZm5NdjJZYk1CNFVKanVOSjVBdDRwS01MRjVUVkpvZWlRVHg4WHlNTVFSU3RMRVR1dTZVRlpXZHJVQkQ0X2xWWXRveFZnbkxaV3psdGQ1azNyRlMzZmVZRDBBYnNsWnZTVE85aXFzRURyMXA1QlBGYnJ0bGxzTXZlQ2xjdUlhTlZuOGc?oc=5",
+      "source": "Bota Sot",
+      "pubDate": "2026-12-12T22:18:05+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "한화오션, 칠레 잠수함 수주에 '구리·리튬 대금 결제' 승부수 - 리드경제",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtVzVBeWU2TnV3R1ltellmUnRfdWRHRWhHOWZRcDRCUDBHYmxIN2lCNjBRenJWakFITjhCYUNncHZaaXVQMFp6X3NuWnliSGRzQkN1ME1UUXhlMVNTRnI2SHBmejBTSUhobGZlbHJMTDE?oc=5",
+      "source": "리드경제",
+      "pubDate": "2026-12-12T21:15:00+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "CATL, 세계 최초 나트륨이온 배터리 ESS 출하… 리튬이온 둔화 돌파 승부수 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNlpqeVFjSEI3YlhMUElHM3ZINzcwQU8xaWlISVhvX1U3WU1nMDZJVURDcldLQ3p1QTRSNHA1UFp3V25uQ2pHanJVbGpMZGNlVXJoanljY1Nrb1lLVHVoOUhzTXM0b2NSODdjdm1HSVg1NDhURDVBSm11TzVuTUltQXRn?oc=5",
+      "source": "글로벌이코노믹",
+      "pubDate": "2026-12-12T20:55:00+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "배터리"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Which trade union did Morgan Tsvangirai join while working at Trojan Nickel Mine? - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1ZNWGNoMUxsUzJuY05MSzN0eVZyNUFub0I1djYwMFBlOEdEam5WeUFfdnFvNkNwRWNUUUlUN3hycEdWMGJlVjFFWko4Rl8zZnhWcHBodTBzaG5HRU1aeEI0RnJCdWhVdEFLS3l2R3VCMXdBNlZiY0JRWFBXaHVCbUVaNFdFbTlBT3BxYnpBMXJjWE9JNGJtM1k2Q3hjcmw2c1J5SGlZWlBIRkxtZEUtUmNyNlhGZl8y?oc=5",
+      "source": "Britannica",
+      "pubDate": "2026-12-12T19:55:20+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "Mine"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "World in Progress: DRC's dangerous illegal cobalt mines - DW.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVlhDd3B3cmQtMEVHZ1dralJidnk5Q0NoV1NfZXRvWlo2TGc1RVZkRVRvLWFTaFF6bXU4S2xsUUlVN01scUc2U3JobXFCdnE4MnM0RVpqVzM1YjdtcFZKelNqaUpmSnpwc0dXWnFrbG15QnNyX1phU1o1SllVZXgyWlZTYjRnUVhiUTB1S0dQcUd0dDNR?oc=5",
+      "source": "DW.com",
+      "pubDate": "2026-12-12T19:46:16+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWNRSHFlSHJGNXl0N0NUV1RwNVFRNFBYZlFLXzNxMm9LZkYxaXAyaG9KMDNBNE01dzI3MFY0WURKUEtIbEtXNDNBMEowLUdFWDJPZmZTUzhhbEgwWFpyLUJmNzhTMTJyOVBoMjNtYjZCM2lnUTk4RW9pbHpjLUxXdQ?oc=5",
+      "source": "글로벌이코노믹",
+      "pubDate": "2026-12-12T18:50:00+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "배터리"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Michigan's Loukus wins $1M DOE grant to turn mining waste into alloys - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUdLTEJqUmhEOHFaQ25SZzFyZ1pVQm5ITXhzdTZpbjdYclN2Q1pFd1c4OFBpLTh6cE41RXhYWXdYeDgtdTY5TVZ1dWNteTJxMEZmSnN6TkJqaDBlaWlBdFdCcTNFbGVKc0NzU3labUROVHV5a2tvNE9nZ3Bab1V3VXlaM00xdFNpbVFCQVQ4Z0xnZks3eENkTUtmVTVnNGpMNkduMg?oc=5",
+      "source": "Dealroom",
+      "pubDate": "2026-12-12T15:28:22+00:00",
+      "mineralIds": [
+        "lree"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "mining"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "리튬 강국 아르헨티나, 생산·수출 급증…K배터리 공급망 기회 열린다 - 더구루",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MaUM4d3BGeFB3bFBIYllZSk1TdEp3X3FKTU5RdkhrWDZDQ2xNRmtxZ2Rrak5rVlhma0k5UDZLSU1oMmtEUXhSRjllampmcEVTOHZBMnlWU2JIS2N5Q1dzSHJVNA?oc=5",
+      "source": "더구루",
+      "pubDate": "2026-12-12T15:00:17+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "배터리"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "글로벌 구리 가격, 2주 내 최저 수준 기록 - IDNFinancials",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMldnSXZVbkR4UE1VNWYtZUFVSTNpRVZTeEhZa0R1SHZJLXVKbUhQdjhJTEhDdGV0cTdLM1FWTkpUazBUaGRfMEJRSjNBRVZrVldUZ2h6akJoNTZEOHVnMWNMbUNSUzB5LXNVVEQ0SXc2Uldhb2YtWnoxVzc4WVRiZWN5Z3hQODlGUVBodW1YMmsycTRiS1NLdzFZX1htM193dmlkYzhtNmlCRU15SHpkUWNCYWVvOENaMTZWbmtrbDc4ek1JX3BKaEtGbWtKZG5tbGRTTl80clNFajgwZDZwUkhib3B1Y2dHZTdLWkpGNDhjdjFHeXlaa21jWHBtX0NQN2Z4M2xNcmpJMG9qR1FFMWdHdlFZQQ?oc=5",
+      "source": "IDNFinancials",
+      "pubDate": "2026-12-12T15:00:00+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Congo Mining Lawsuit Highlights Potential Health Risks Of Cobalt And Copper Pollution - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0FmTFUtQ2pIZHJadTFxT0RMN2Zqc3ZjZUtLMnduQVVROFdMcXFjMmZtZy1hSzZSQ2hWcVEzUE81Q3doenRxVnBsWkdLZlJzLVlLLW9vRWFobm53U3loYTZJeXBKdmcwNVh2MldZbFE2bDNub0V3UWhkd3RXV3padlIxVmwxUEtYUks2dzhsYThlQzY5OTVTVW5qc2NyWEU?oc=5",
+      "source": "Yahoo",
+      "pubDate": "2026-12-12T14:30:00+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "Mining"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Focus Graphite Inc (FKC0.HM) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kalFFcE5RYVlOWm55M0U1R2pxVENuTVBuSENwMERLMlpzQzBZM1pEWWtHZ2lUNmN4d1k5c3Zkem9WOXg5dVpXQ3dhcm5WbnNuWk1ZOU5VSEtyNndvRUZSSmNn?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "pubDate": "2026-12-12T13:42:15+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Carbon-Coated Graphite Anodes Market To 2035: EV and Storage Demand Drive Growth - News and Statistics - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHpMRU5oaFBUSC1kTVV6Y2dHLTJJVjEzWU5CT2EwSG1RY2hFNTlxejFjRlhRMzRvZE5LOU1oRWluZV9JVVJJN2h6T0xoSEg2b2FrMUxHOWd3NzFnNlExVzdyaHRlTDhxLWNZT3JhTElERTNBaEVWYVB6NG5sUF9lT3dvOFpOa05hT3U0bndVWXMtalgyNHVsWi1nR1Nrek5qejFHVE9uTkNHTjI0S080RjU0Zlg2VEZDdFIzaA?oc=5",
+      "source": "IndexBox",
+      "pubDate": "2026-12-12T13:21:06+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "Anode"
+        }
+      ],
+      "stages": [
+        {
+          "label": "소재",
+          "evidence": "Anode"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "탄소 코팅 흑연 음극재 시장 2035년 전망: 전기차·저장 수요가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0R3UzQyQkVIVERyWEZOSFk5REhWMEw0YlptWVJPblZ2aEtrV3JNWDdwcUpJcXBNTWFhUnFNQVNwRHp0SHBYemlZRGZKeXQ2RXE2Y09LMTJwakNRZFFfeVVKLWNjSExQNmdpNkdoX0JKRVFpdFhVdTRiVFdNN1hReUdfc0l3a3R3THpUeE91V20zbXZuNGo4OF82S2w2VUcwSmxsbnNBLTIzTWotcVZMS2Z0ZTNmNWxoek1oWnA4WXY?oc=5",
+      "source": "IndexBox",
+      "pubDate": "2026-12-12T13:21:06+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "음극"
+        },
+        {
+          "label": "EV·모터",
+          "evidence": "전기차"
+        }
+      ],
+      "stages": [
+        {
+          "label": "소재",
+          "evidence": "음극"
+        },
+        {
+          "label": "최종 수요",
+          "evidence": "전기차"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "美, 배터리·ESS 232조 조사 공식화…K배터리 소재·부품 공급망까지 영향권 - 토요경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92bFNEM2lDV3R4UkJmZWpzcFk4OFlwZU1DYkpQdmNoWWZzTDJjZkMxOVhvOWtJNUZZUVRDZDVROUZuSHh5QjkwZndrb1hTSXZRWTNQSnlvV2IycFRvWDhZc9IBb0FVX3lxTE1PbFZDWUpnRFVOZ2dTbjlJcW1vNE9FTU55d2tYbE5wbTVleC1ZZGNfeWpZR2pmM3J4YnE3OGtNc25fTEtmWFB0ZUYwWlJ4YThtd09UV1RhMkFuaFlpUmdVVlNycWkzLUJXcXpkck1Ncw?oc=5",
+      "source": "토요경제",
+      "pubDate": "2026-12-12T13:07:21+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "배터리"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Alabama proposed as next U.S. supplier of copper - APR | Alabama Public Radio",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcS01WEwwNEMyVG1meDgxaXlNd3BXTzFuZl9ral9qOUtadDA4N05CaGg3T1BpZ2JpRnpjSzFBeHhPYWs4akl5ZWRDZjZHUmNNN25DdkxEYV9jcm1Sa2s1TXlEd25HcW1YS3pVOTdNcDUwZVVQRUtFNTl3MXpnUmZYS0YxRzZKYm5TTW13?oc=5",
+      "source": "APR | Alabama Public Radio",
+      "pubDate": "2026-12-12T12:28:10+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Azo Dye Shows Nickel Response in DMF and Affects HepG2 Cells - Bioengineer.org",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQTZ2MXJvWWlWcTU1S3dnTjJHZVhoLU0tc1VkQjgtRUJkUzBJSVRaSmVlcVN4SmJWYldwX1hUMjNxTmVsc1h6X2FhZW04ZjBKOGNZT205M0xPbG1Jc0JoUmc2M2ZWM3FVVXM0dmw0VDA1cWRHYVcxZDV6TnpIeEhEYjl4YUtEc3huWTVTT0lR?oc=5",
+      "source": "Bioengineer.org",
+      "pubDate": "2026-12-12T12:13:42+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Top 3 Canadian Lithium Stocks To Watch In December 2026 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeF84MmRCazJLcWtDZXhRV2s5S25Vdl8zNWtmb0Y1d01vaWJMVW9laU5oQmpsSkVka2RKTllvYmJ6SDQ0SGxXWmtYQWZzZWpvYXJITDB5TnY1ZUxaczdUUkZTQzFzU2gwNlc4X0tvaVRZZmNWR1hlSjhQZXhLMjZ6QUUxT2wtYTQ1TXpXZWpEbnpVdjF0MC00N0FZcV9TWWtv?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "2026-12-12T12:12:18+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "(기자수첩) 의회에서 질문하던 권봉수, 이제 구리도매시장의 답을 내놓아야 한다 - 새한일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FUTRVRGtKdm5fb3hNTllqVTVqT2ZjNUhQaFBGT0VCQ24tWjZuRjl2enM2TlFOLTVKWUQxSzJWR1dmN1lJbjZBcHozZ3hjZndXQ2FTS290em1nekhsa2pCTGNMQ3g0d9IBakFVX3lxTFA0MG5oWmp4cXE3M0pySkRCWjh0RVFlVDhrcWxrczN6WGk5eHlQTUlDc2syWjh1X1IwN05tZUZNX0RSbS1UYnZCRWZ2VXRGdmlaNTJOMlZ1NURxUzdjVjNwclhxS3h3OGRjTnc?oc=5",
+      "source": "새한일보",
+      "pubDate": "2026-12-12T11:33:45+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Digging deeper: early-stage social life cycle assessment challenges of lithium iron phosphate batteries - Cambridge University Press & Assessment",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPbWxmUkhqbDBkQk5DT0pCcFpuSzltQ0x1Uld2bkxvUktiVTN4ak1fOWVrQ1pIZ0xKOUY3Q242YlpNUDNqLVIzZG5USzZMTERBYmdkVTJ0SU5ySmZmemlWNmF6MWtLQUFONXRKOVlPUmMxaG94VzdxT1RQR2tuTzM5cndnRkRJTHE2VFhFWm1mYWNfQmhHVk90a01IaFVqVDYwV3ltcW1lWE50d0VSZ0N4cl9DZjBrMW5oUk9MUlNIQUdULWtqNk5BRGtSLTFNU2x2RTl3RHo0RG5fLXZXeGlWV1g4b3ljbldBUnNua0lTSFVMMFl6Y1B5bHh0NGxFQWdoNE5ycmM4SHR2dTRfNDdpSkNTU01lMU1ncDZrUnVMdlktbjhEa1NQTWNicnE?oc=5",
+      "source": "Cambridge University Press & Assessment",
+      "pubDate": "2026-12-12T11:00:16+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "batteries"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Graphite Arts Center Announces Winter/Early Spring 2027 Classes - Shoreline Area News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzBNRk1HYkN0QnZLTXRQMlowRkxvVTFLUmdQb1JoOHFPeGFLVWNvS0tEcVJTZkM2aEN1MVd3M2VZb2FtV0NldXFidUJFbTl1US1FYWM4YkFPVXVDb0tHVTFlNnFyUmgwS1lQVjdOQ2l2dVB2bnk5OFhBeUJCaUZxM2dWaw?oc=5",
+      "source": "Shoreline Area News",
+      "pubDate": "2026-12-12T10:55:00+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "친환경 전기차 뒤 불편한 이면… 배터리의 시작과 끝 - 데일리환경",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MU1l0MElrTDYxZlJEWmp4eXd2TzMyeFV6a0Zpdmo1QnFCYy1SWVI1YTQtUGFQNk1iNFZuM09PZ2RNSEVCSHVUTmZKNllIM0puRDNBX2pqN3BRdmhoUTZHNEtScw?oc=5",
+      "source": "데일리환경",
+      "pubDate": "2026-12-12T10:20:19+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "배터리"
+        },
+        {
+          "label": "EV·모터",
+          "evidence": "전기차"
+        }
+      ],
+      "stages": [
+        {
+          "label": "최종 수요",
+          "evidence": "전기차"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
     {
       "title": "India: Import manganese ore market lacks direction amid weak alloy demand and holiday disruptions - BigMint",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUll2QnVmUUhYU1VIdENqWE5RLVVLaWh6V2FBdkw5YjlkNXFKNkJkYVhJNm00RG9zdmFFVUdZdG14anBVUVhRUjhUUUpiOEVZRUd4MS1lZHhyeHVqMkNwcnV4dkthQ3cyV0pxUlRJWXI3SXB1Mi14cXJnaUMxY0NMTTQwaGZhaU9JTlBQOHlqMGNROXJwcE5fVFc3WS1xc0hJNzV6VHJJYnItR2RaSmxKbjZSeDRjVDZtRHNMdm1QdEVxRzhwUms0Y1JJOHJsLVlQNUVoWXVJVndUZw?oc=5",
@@ -113,6 +791,24 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "Sacramento firefighter talks challenges of lithium-ion battery fires - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNakl5ZWc0QWl5bzVQeUk3Yk1yemlCVHF1MzczUUJtbzA1djBHbS1yUk5aQ1hBbFJpQnFTcm9NYk5KdkdZdVJhMlBvT3pJRkxvRUIxNFVudVZfeWJ4UTZKRmN3N21jZ0RKWU5UZ1lSOVE4cUJwVEhiUVVXQk1GcjQ1TXBpTWN4T2RIYXgyV3ZSOWstQ0E0SlJiamdpWEFSMUNrQTVoWGVWVlUwMVRaV0JZ?oc=5",
+      "source": "CBS News",
+      "pubDate": "2026-12-12T06:08:00+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "battery"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "中 연구진 \"세계 희토류 90% 중국에 매장\"…美 추정치 웃돌아 - 뉴시스",
@@ -251,6 +947,24 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "South Africa says ambassador lacked mandate for reported US trade offer - Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYm1rRmRuZVpfNlpxaElNNkI5V2NRWWRGMFQ1VlJIc0FPaUkwdGlpV2JiSFNZTkdjcWtJeU10TXhZZWV1bGZfY0FtcjBRcGVzeFd2S0dFYWxvMHYwaE00MmRFMHVZLXREb1dWTndLdzdjWTBxaWxDQXc1RElxenNBelJWQUFNQjVQVEFSenhjbzRjeF9UQnVhRUFlcU1jZUtH?oc=5",
+      "source": "Mining.com",
+      "pubDate": "2026-12-12T02:37:46+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "Mining"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "교실에 온기 불어넣은 ‘나눔의 힘’… 구리남양주 교육봉사자들 한자리에 - 경기일보",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JTWJWNGRhQnY0TGtvMDNsS3AxaFhRWjNidnVJclRvd29GdDhZczI0QmY0MEtjanhuRUxiRWJ5MFh6aHJxX1RSRXg1b3ZoeGl0T0w5b0hfWF8ydTQ?oc=5",
       "source": "경기일보",
@@ -262,6 +976,32 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "Untitled, 2022 by Boris Kurdi, Graphite and letraset on paper, 27.9 x 18.4 cm (2) - Ocula",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95cG5WVlctbFRQcV94YzJiTFZwMU1YT3Njdmc4amtpM1pfRkpJNF9qSE05anNDUlpaTTR0WkdSMWZJcGhxWk9yU1g3M3lXX2dUVm94Y2tBeXJVd0NONVNYTXI4eHE1dFZRYmtncGw5XzJtSW1ZM2pjYUd3cFhfdw?oc=5",
+      "source": "Ocula",
+      "pubDate": "2026-12-12T01:06:14+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Three-Vehicle Crash Blocks Traffic at Copper and Willow in Fresno - GV Wire",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnBhR1RNRElhd0YtT044YXAtZlRybU1RWVdFZmd1NVJzN2kwZ2Zndy1JX2REUHJGUE14MjZvRkp6MkNPaHpiTmRqNGNnbkxCLVAxVU9ZUmszM0Y3bl95Z2x4YnFRRWtKTDFkVWRDS2wzQkJhdGdzeGJvRWJXTG4wMGRtaFlBd0UzZ2dac2x6R0xzM3FqQkwwMVR5OE4?oc=5",
+      "source": "GV Wire",
+      "pubDate": "2026-12-12T01:00:05+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "FeCo Nanoparticle Powder with 15% Bismuth Measures 692-Oersted Coercivity - Bioengineer.org",
@@ -326,6 +1066,19 @@
       ],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "200-feet of AT&T copper wire stolen in Adams County - WJTV",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm9oMVNianJMemh0WGJiTFRJcHhfYzVDb3ZIdW5qNXN1MV96djRRQlJIRVNxYjVmQ01vU0hZT19IT21Md0JoVjE4UGdDRmNtQXBWX3NwT0lodVUtcFlBSlpRVlJON01lWmVRdW5wekR5cmNyaE1KSHBEeEZJckZFMmNxMDlfZXdNbmRfMC1PeC1Pd9IBlwFBVV95cUxQeWZYWVk2WVd3V3h6R1FERWs3M20xeDU4b0M0UDZldUVRTERjT2djRlFxX3NWLUNKWTNXQkZVT1BaZXBndE1ORVFQTWhFOE8ySGRPbndsdWh4SWZ5XzMwMV9ySTNTTHRINFAxeng0SnpBNFpPM1UzN3VZbDVxNHpnVmFQVmNtYzFBcEl6djhWOEc0YVg0UG1R?oc=5",
+      "source": "WJTV",
+      "pubDate": "2026-12-11T23:12:17+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "그룹14·앰프리우스, 차세대 국방·드론용 美 배터리 공급망 확대 - 더구루",
@@ -489,6 +1242,47 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "Samarium Cobalt Magnets Market Size, Share & Forecast 2036 - Fact.MR",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BSEZsVjQ0M2x0dVlGRUpuaHdmdjAzU05zVUZvNXJzOUN6T0dpT3M3bTVyMTJOV3gxY0szSG90QUs2c0hsMDN0WWkyQUNjVlZVWlVZMEZJX1RnZ0FXR1BwQkkzWm1QZnhrQ3c3NA?oc=5",
+      "source": "Fact.MR",
+      "pubDate": "2026-12-11T18:30:00+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "부품",
+          "evidence": "Magnet"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Volt Carbon builds anode-free pouch cell as its lithium-metal cell reaches 2,000 cycles - Charged EVs",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUGFfWEh4Q2ZUbnZaU1oyQ1kzalRHTTg5RklJVWRIWHp1MVFiOEJjNHpER2s2LTFuUEk2Q24tSnNsNUlqU1ZlbmhVaEpoZUsyQlNRQ0RrVUwtWHhYTVhlR2htSjZJeEt1amwycnI2cGFzbjJVdGRYU3JfRGVSajdYOURHNzZHZF9jaDZPTHFHMVh2WlZxV25SZURIU1M2UEFUWFA1Y0pKcURHQXBUMXNuVmlXajlad0ZqejhV?oc=5",
+      "source": "Charged EVs",
+      "pubDate": "2026-12-11T18:15:27+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "anode"
+        }
+      ],
+      "stages": [
+        {
+          "label": "소재",
+          "evidence": "anode"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "California copper fight is boiling down to court decisions - Fierce Network",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXlfYjlwbk0tcG02Ykp3Q29mRFp3QzUxNjJsdkpCNjZ3U1haN3A4Z0oyUHdQYndSeEFIVm93a2loaDFBNlh2SjF6X0pXMk9UUmlrdUhhSmZVRmpzMlBDc0lyN1NVQlNHemgtTjZOUUtveVBULWFBUTF1SXVXMWQ5NEZBVnREc1NZX01FVC1jVVpHZVNmdFhZTw?oc=5",
       "source": "Fierce Network",
@@ -554,6 +1348,24 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "Lithium battery from electric scooter catches fire in Virginia Beach - WAVY.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0Z1RkRGX25sMl8xdWtKYnpkMEVsSWFBTC1WQVVXNFVFMGR0bG5LVjl2ajduUThwT2t5Q25TTUw4V3F1WmdhRGdoTmYzMTh2Q2FadW1IT3NpbFlCc2Q0LURjX05uR0prcDJDY0JpX2ZxSTNEeHlGSndod1Z3cmxHZE1sZDZLYkZTTU1SQUh4d1laX0lDVEl1OWNDaGQ3SGlPRVRISUFEWE1WUdIBrwFBVV95cUxNVzdaeUlyU1VXdzlvNzhZbGsxVWdOZkZfX1U2TnF0cjJfNHpZQk9qclZWODktQ2RBb3VpTU5FZno0d1Jsa0NsUmo4QnJfUEVWcGZkZjd2MUZjRHgtd0tMMGx1VkRKOFJIMDA3UU1aUFI2LTJicXlHMzc2bnBlSEE2N0h1Rk5tS1V1Mk9jYVZ3STFoRnd1YS1Pd3plT24zVDhvU2tuaXcyeUluTGVnZEJR?oc=5",
+      "source": "WAVY.com",
+      "pubDate": "2026-12-11T17:48:37+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "battery"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "Norway Maps Huge Seabed Copper Resources, but Mining Questions Remain - gCaptain",
@@ -665,6 +1477,37 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "BTV Explores: Gold, Silver & Critical Minerals - 8 Companies to Watch - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc09qYTRzT0hNU19ZeGFlR1hNUW5kd0N2RV9RRGMyalpLb3h6U2VRWHFqX1I2VHdhTTdKbGpwdGNrSWRKdWxTVHBhdkJMV19TMVpTUHBSUjUxNGNLVEtTbEZuZ0RVY0VDZWFxa3JfNl9rSmhHdk5zc01jbGFGSnQxOW5MZjNHS0pNNDhIVUpoQlRBelk4Z0xCanZTMld4UGZZSW9yVWtuTkZWWkRtNk9RN1RGdUxuVTFReDdCcHViVlRQRHpZZ3YtR3Fja2NaWjNSaUt3U2tvU0pzT3BFM1g3cDRtMA?oc=5",
+      "source": "The Globe and Mail",
+      "pubDate": "2026-12-11T15:31:29+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Atalaya Mining Copper (LSE:ATYM) Wins Touro Permit Backing Following Undervalued View - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTlPT1BSTUZNQ2hMS0ZqQ05HTFVYMXB1cTRSWWl3cnQ2bk8zdHZiUlA4RXhSRF9lX1A0aHlYM3QzTFlRUTBBVzg0czBrV3N5NzRTaFh0a2h3X3pjc2lDSEdvNEdNTVR5cGVZYnVmYUxvY191SWh1WVZucmtMWUMzQ1pKODR3S19rMElOZWtvdWtVMDUtcWNFVzB3UQ?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "2026-12-11T15:12:54+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "Mining"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "EU 대기질 지침 통합…비소·카드뮴·니켈 목표값, 2030년 한도값으로 - 비건뉴스",
@@ -814,6 +1657,19 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "[SMM 귀금속 분석] 연준의 매파적 입장이 귀금속을 압박하지만 장기 전망은 여전히 강세 - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxQWi0zakhQQ2NZWlpPVTVRUXpBQVVqSnpUVmJrMkJ1X0lPdnNVMDlVSEU0T2tWTzVKZ2ZSaW9rOWFzUmZmcnhvWkx1WkMzWlF3WVBXazlMcFpLdlZPY2IwaDd4dUg1OEdTbm42Umw4OGlqeVY4SU9Ncm9GdkhENy1qWXozdnR5TDY4SFVTWHc1ME1kSG9HTktTVzc2djV3OWhXMEl0am52N05Za3RrR3B0RndYWHg1NzhRZ0NjT2Z5dlIzY1pFRWpBSHJsZEVDMUtBVmROLVZ2MmRCcF9XQjdiNTNKTTJTZUE0ZGVod3BqX3gzUUpXVnRWMUNBVXROWXdyZE9YVUNRbXpRc1Qta2pPdUhicG5PS2c5WkdTZUttSUJoc3gxUlByWGQ3WmVnY1dDZjY1SXJBTDR1YTJ6Q3JkeHBsX0RIbHdrMGFRMXcwSzdhRGFPVWZsak9RUUVzY1dQNXl3QnZkLWlyYXZ5dnNITTgtX3JjNUNtcVV4WlZmaHQtWDhVaDJSd2dyRk9BQ3hiaGdkNFNnVTFKVVppNVJubHdmRzFPY2ZMa0p0cnlQZlRSRkczUVR2Ql8wQ3Nhd1ljT3FjMm5SWnBZTXBlbkZPQ2ZuQklVUUtGLVUwM0RaWXNjb0lqSjBVUFJHRnl0NGhucTgtRjQ2NGxzZG5JOFV3RHlLS2NQVUluU09WZ1U5X3pjbkprX2pKWnluRDRjUzdpZ25J?oc=5",
+      "source": "Shanghai Metals Market",
+      "pubDate": "2026-12-11T14:07:25+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Fidium pushes copper retirements as Verizon deal enters play - Light Reading",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdm1jT3I4WVVxMmRIM3cwM3RwUHhXRHFrbE50ZmFHaWNpVVJNQ0VUTmMtTmRLTFowaTF1VXRIX2pOR01fdnVoc2lIVEhUSmpac2JwT1BTZUp2Z05rQzdxbS1sVEZsd01PQ2tTYnVYVDhQdmoyQlI5NkZPNHk3STRxUmhLRHF2VVkxM3FpYkVaVTR3NDJkbjVNaGVfQWduNUhx?oc=5",
       "source": "Light Reading",
@@ -879,6 +1735,19 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "POSCO acquires 30% stake in MinRes lithium venture - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb3VEN0VTNW9qRHNfV2Z6bzQzcnU1T3BXcHNSZ3pqUm93U0tFVjNqYTdEUXpYakVJZUxwb0UzTnNNVnhlaE5oalVHekZDVk9xTi1zMTFRU0J6MExFUU5od0N5bzVuMkg4WmlGaEtJZGVWS2FMWFloZDc1dGxDcGpIQnN3?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "2026-12-11T13:18:44+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "MHP Launches India – Romania Tech Corridor, with MHP Romania and UBB as Its Romanian Pillar - Business Review",
@@ -1016,6 +1885,37 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "SMM Steel | Midrex와 I-ONE Steel, 80억 달러 규모 텍사스 제철소 예비 계약 체결 - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQYkZuUElIay0yc3Y2cWlGNThxWF8xQTR4NV9YUlJkdUVMaEd6Ym9vWTZ2c3R5M1FKby1YX2tUWUFteE5pWDNwTnNLR2Y0TDBJLVdMVHp1THMxM0VJdm1OWUp3YTVvN0JyVEhINHdLWFh3U3dfQi1WRDl1V2VIQjQ4anpoS29TUGZiZWhYX3ZGWDNhVlVLM1lwZHQ0YTB0REtPeVpBanM1ZzJHc19NOE5kVDNCVEVuLWdzd05yWHRUY2l2eFk2M2lLdHdISllvUHVpNlUyeWhoSF83MDBnTGhham5XSmFjZzBsZldKaThXYzJmNmJkLXNzaGtTWnhYelptSlkwOW0ydEY3YlJ2UHJ6NGpFNVdwM3M2cGctRVBNckEtUFJHR2w3SHBISDU2V0k2ckZWay1kTDFBX3lZUEZibHBPTzMxbGloUV9sbjEzdnVDdXdBVlRaS09XTGZmejlIZVdaUGFfWVYwaWpOT2VvTFVZVmpRdndZVHVkWGVlNDdNdmQtOTdhR0xQdzNwNTA?oc=5",
+      "source": "Shanghai Metals Market",
+      "pubDate": "2026-12-11T11:31:00+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [
+        {
+          "label": "철강",
+          "evidence": "Steel"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Stereoselective radical polymerization mediated by organocobalt complexes - Nature",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RODNzeG4zaHRvT0VsMkdLZEF2Y2gwckVCZzh5V0REemlvc3J2Yld0Zk12b3JCTGZzVHJ6amJ3eWUwOVZuLU9lZHFwVWFjcmF3b0tYOTRhWGtyZE5SdW4w?oc=5",
+      "source": "Nature",
+      "pubDate": "2026-12-11T11:17:06+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "COMMENTARY: Lithium has a double problem — price and pricing - Reuters",
@@ -1170,6 +2070,32 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "현물 알루미늄 꾸준히 하락, 알루미늄 스크랩 상인들 사이 공포감 확산 [알루미늄 스크랩 일일 리뷰] - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxOX3M3Ti1ta2JBaV9VQkJHakJYa1pvRk4yQmhKOVNhSVF0U1VJM3QtNmRfdU9fUFRkbEE3Q3NpUXZPQXd4YlhvUWdsRTVyakwyWUcyUGtUYjVVcWY1c0tYT3RGLTYzQ3FYQk9pektsUExzSkNVQTl5OW1NM3VSSzhydFBBRk9Ta3BFdjFEdlNRanBrUTVDWkhod1FTaDNTRDE0NDNYbHRwVTJIMEh1X01MZDdFdFBsM1U0VWJmMnRhM1ZEdEtCQWIzVzBaMjhvTzMtNTluam9UV1V4aDlFVml1NHFjNXRRY3FKdHhDM3k4c2dPSzRaSS1kNDluU2N6UDdMOUxMY3c2RW5ZRzdQaEhzdlNqZ0xJMFpDbjZqMDM2d3RyNmdhMVNsYkRRYjlTb2pzTXp1MmMwNEpkZnVUc1BKNUdwTGxHS0I3Z2swQUN2R2NYdy1MSGNoNjhVUXk4VnZjSWlNdGNkajZKcFVaWjBFQmxoUFdtbF8tSXlZWTlQY29nN0RVeVRpQjRPejFhYzF4ZXFlTU9ZLWIycktaLWJQXzZvbkNPai1wN0lkcVVWXzgxVWdXS0lsZjV0WHFWTFE0T01ZQVpTWHhLM2lsMUNfQm5WeXJmb0hxU3hkemhacVNKbTlHVEdLV1RTVU9ENTRhRklGTUJteVM0anBaYWVoaXdkRXhSTXdmRnVSa0FRUHlYZmFDVmR4UkxqYXhEQVZ2cV9lbFZhMnlRU2Jzd2gxLUIxZVc1elUxZnFfUGhQLU5fd1k2ZC03cWdyM1FkZmMtNFhWN3dPdExmUUc5MV9qTl9IZklfcG5NcGc?oc=5",
+      "source": "Shanghai Metals Market",
+      "pubDate": "2026-12-11T09:10:00+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "King Copper Discovery (TSXV:KCP) - Permitted 36,000+ m Drilling Plan at Colquemayo Nears Kick-Off - Crux Investor",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcm05VTlFT0FhclBVUUkzZjBnbUJ1dGJ2bW9BNjJ1bEplWkZSZjZvTjcweENwMGZiWG8zakpac2RoMXB6MWtsSXU1bmVYVGQ0TzItTk95NmFaZmI1a0N1OTRESW03M1JRM3dHNFV4ZVdIQm5lSnVkSTEwYWV2Q3VXVGI5alc1Z2dOOE9DM1dCVy13b0NMNm44WUxEV3V1b1ZjSVFJQWZZWDVjN0VvTDFCZDFrdlpPU3h2cnprZldEZWJDb2NvTEU3c1BSRQ?oc=5",
+      "source": "Crux Investor",
+      "pubDate": "2026-12-11T09:05:27+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says - TradingView",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc0pCcFo2eGRRV2ZObFBPbkhuQlJiS2FYWXFoVDJ1X3hieU9YVVR3bEFQeWdodkdfNTZoalJZVHI4d21qcUtLXzVYQVFYdFRjdWg1YmllTkt5VGZXb2IwMVVxdWVMRTNJTkJPNU5hNmpVMU9RTHN4LWE5U0t5TFNhZUxROUhlUlIyanlaZXplZnlUREEyNDVMa0RPQzZFeFpZQnpUZTBzOUVDU2p5SUM2Zmg4eTFxbG1JMXlLbkZpSjR6STAtV1V4c1FTclhfQ1dXSVNCb0dYWVMtZS1Mcmc?oc=5",
       "source": "TradingView",
@@ -1262,6 +2188,24 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
+    },
+    {
+      "title": "포스코홀딩스, 호주 리튬광산 지분 인수 완료…원료 공급망 강화 - 한스경제",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Da2dPZXA4U2lSTVBDaHhNZlpuYUhMeWIxcm5sd281MV9QbzNTd2dGT3BMaGVRS2pmVFdOSTNDY29GQUpzcGZld2FvNVVhMXFvN0hfdUVtWlZQUDJ0cVpfVkFfa09xY1pvQ0Y40gFvQVVfeXFMTXJmUVJjZjdtMjFRTE03dDItRDNadS1ZMWdCaHowYzl3NGh3S3ZocVpvcVNpTk5GY0ZUalppT3E4ZzNvX01PN0JCT2FLMHBaZVh5QXVieC10ejVmMzZOTkt4RnJFUUNocVVfbTBPR0Zz?oc=5",
+      "source": "한스경제",
+      "pubDate": "2026-12-11T08:34:02+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "광산"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "[SMM Weekly Review] Spot Market Transactions Sluggish, Nickel Intermediate Product Payables Remain Stable - Shanghai Metals Market",
@@ -1710,6 +2654,19 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "Sarytogan Graphite Limited (M28.F) latest stock news and headlines - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uODJYM0NKY003MWJlWjZFZWlEZ1dkX1NHVTVMSi02MVlIOFFraUJ6cWM2V3R2WVc5cnNkdkI3MVJyQVJHOV8zWnNuVFRZeVp5Z3F2b1JZTklLdw?oc=5",
+      "source": "Yahoo Finance Australia",
+      "pubDate": "2026-12-11T07:03:55+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "MHP Hotel AG: Beendigung des Aktienrückkaufangebots - TradingView",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zS2RVdjN2YXlsaVE2ckpYbVl3YkJQYXcxNW03Nm5QcDZUSEdxV2VLWnpxREIwOWFialB2WEhWcjBsV0hrSHNIQXBCVERtY29oTWw5c3phdFgzMnFqbHFwekxsOA?oc=5",
       "source": "TradingView",
@@ -1777,6 +2734,28 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "Albemarle said to explore sale of lithium refineries in China - Mining Weekly",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2FOTnNpOW9SNm1ZYjZDUzVfbGtnLTB0TXJram14aG94MnZNSm5IQmV3ZERNbmNUUWtCdkpPcXNfc25uUmtLXzlza19CbG1FZWVhQ3RJT1ppeUxuX3JHaFpwT1J0ZGdlcnZHUTh1dGJndl9vcGZQZzBxUV96eHh4S3M0OXhuRnNfQ3BlRXRod1BDYWVqT1FiZnY5ZFFHeFY5MWVRQnZrZTdHWGJST0E?oc=5",
+      "source": "Mining Weekly",
+      "pubDate": "2026-12-11T06:50:00+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "ore"
+        },
+        {
+          "label": "제련·정제",
+          "evidence": "refin"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "포스코홀딩스, 濠 리튬광산 지분투자 완료…우량자원 선제 확보로 글로벌 핵심광물 공급망 강화 - 더코리아",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aZjJ1eURBVzcyRW9yV0o3cTNMUHExdlE5eGRfWHU3Zi02Nl9yWUI0cF9mOFRwVXJJWXBUWjNjbFFzNDItUDRpZmthWQ?oc=5",
       "source": "더코리아",
@@ -1808,6 +2787,19 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "[이슈] 삼성SDI, 각형·LFP·전고체 '3각 편대'...EV 넘어 ESS·로봇으로 영역 확장 - 팍스경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USEZ0YTktMUlvYnVhdUJnWTRweTJPWU0tVU0teDExa0MybXZsQlBkOG84bGR3VmJ0akg1cU9KbWlKYzI4ektPbXF6M2FKZjF3Wkw4ekN3VFVHM0hCZi12YjVoMVpvaXBv?oc=5",
+      "source": "팍스경제TV",
+      "pubDate": "2026-12-11T06:48:26+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "포스코홀딩스, 호주 리튬광산 지분 인수 1년여만에 마무리 - 중앙일보",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvSzVSbmdCeFVMTEFXR1V5VWQ0Ukg3QktKamMtZXJRV05ob0hUREoyQWhZSTZSVEVhZEFUZFRQalo3M2hzLUZrN2FEM19BYkZvTHpjdHFB?oc=5",
       "source": "중앙일보",
@@ -1824,6 +2816,24 @@
       ],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
+    },
+    {
+      "title": "포스코홀딩스, 호주 리튬광산 지분 인수 1년여만에 마무리 - 미주중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pLUxsNHhnSXU4RE5XN1lGNEFTcy0xVzU1U093TFVHaGd0T0ExVUFoZWxWV1RaUWFmQ183a3d4TklmdlZaTmdSbHV5eDI5UGs1cWVsY09nWndNZUVldWJJZERn?oc=5",
+      "source": "미주중앙일보",
+      "pubDate": "2026-12-11T06:45:00+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "광산"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "구리농수산물공사, ESG 연계 도시농업 ‘구리이음’ 운영 - 인천일보",
@@ -2041,6 +3051,24 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "Vulcan starts Frankfurt lithium refinery works early - Automotive World",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmVONDRjeTRIdVF3WVlJeXRuLVI4SmNQcDkzaE5yX1FsSTJXeEp1eTExRTY0TWZMRFhyNTk5SjZqVlo2WGhLNV81VUVUUFlfbmVBbnhkdnQtVHdycWh4V01fWVZMb3p4SG1vRXVmd3kwb0lmSHRZa1VwOEhvQXdWbDg0azFkQ1NuOXVWNkdIVlB4YmZR?oc=5",
+      "source": "Automotive World",
+      "pubDate": "2026-12-11T06:10:42+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "제련·정제",
+          "evidence": "refin"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "장인화號 포스코홀딩스, 1조원 규모 호주 리튬광산 지분 인수 완료…핵심 자원 확보 가속 - 필드뉴스",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xTFdUTnJPRElzcHdqV1NzZUhhZlpDVU55UDlSUDA2enJ1dDBaV1VmT2pmdVU5Ynd4Y01xV0JhRW5uQ3NhNHItQ3pfUWo1TDJWTHM3WEltUVprNnpjdGpkZVFQNGtNYkpWd3fSAWxBVV95cUxOVHh6LTlqaThkMlNPeGpEYXlOMWdmVkwzWlhTT056VTg4cm1NU2ZUaEdaX1ZDRUhCUHduaWVIYmFHRDh6Q3RIR1dPams4R1ZFcGZuRElpaEItTlRBNk9XcFhYZ0JyS18xUVkzekg?oc=5",
       "source": "필드뉴스",
@@ -2244,6 +3272,19 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
+    },
+    {
+      "title": "Ex-China rare earth industry accelerates its global footprint; ex-China market rare earth prices show mixed performance [SMM Rare Earth Ex-China Weekly Review] - Shanghai Metals Market",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOVzVSaXVjX1lwdnhFcFFoM0pYV0J4a2FLeE5YVXlzUmRNMmNVQWNkb21nMTRLbzYxYjBQVThldDZqWDV6TVc3dnF6U1RJNjBwVFhuRkc5VTdxSGpmQ3RKblJnem4td3BSWGNLRnNDVVNkekJfYUVRbTJRX1NOcjVMYVZYazJxSTBEUDNuUDlzZzJMLTdHaFpZUWVkRWp4dThFa09ZSW9UR3FNcXJqRE9vUnRFYkNjeTdBWDRrZjI5Y0d4ZTZqazVjMXdYX0ZVSGxPWHhZSWpVMlZxcUZpcHdKS1U2dE9kT0M0aGJPcVhYN2xCZTV6MzVHR00xWkl5R0RzT0x3bzJ5d2Rjc1dnT2Fpb2dvZWFhWlNKM0dQV3VqaldFWW9kOHpyS3JNaTMyOEd1bnBrXzhORlIzenlSdWlyT2d3RWs4OFktd21LZlZLeTQ?oc=5",
+      "source": "Shanghai Metals Market",
+      "pubDate": "2026-12-11T05:34:00+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "원료 호주·금속 베트남·자석 미국…LS그룹 탈중국 희토류 공급망 첫 가동 - 마켓잉크",
@@ -2805,6 +3846,24 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "포스코홀딩스, 濠 리튬광산 지분투자 완료… 우량자원 선제 확보로 글로벌 핵심광물 공급망 강화 - 포스코그룹 뉴스룸",
+      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPNlc1cXg4V3duZGVHalJEQ2lkcy1IZ0xEcmw4aFl6TE9lWFBYRzJ6eDhhT1k3R05sQ0dxdXBOZ1hKWUFmMjZmMUhiYTVNV3ZMQWl0UnFfU0hPYmZPbk10WVNwTUhFZXVJekhjMVBnaEVkRTZPVUxxdGhmQ2tzNkhpR2RLZGJjWmNSVFptYk9panFPdnI4anI2ZC1LZVRXQlNCUzhRd3ZvZ0QyUThlT2NmMUlSOEN2enJkaHNNY3JaSERiWUNGODc0MGZSZUYyeXZrNDRfZmZYTlp0N1VVSVo1R3lUbFJySmNrRU41ZzRfS0x3NFNNWVJfS3FLb0NreUhLekY3QlpZcFVHVmcyWUlnNkRQVHlHSTFNWUNfc2l3TWo2Qk1LNE9qcGJxd3RSNGplektiRDM0QXpLdWlx?oc=5",
+      "source": "포스코그룹 뉴스룸",
+      "pubDate": "2026-12-11T03:53:59+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "광산"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Urban Growth Keeps Copper Demand Rising Through a 2027 Surplus - Crux Investor",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHFzMVdONFVNMDlONkdVRk1QNDFiSGgteWlTcFJ4cV9LcHFkRDBDOVIxV0tTMktONEY1eU1FYjBJWHBlZktKTDdkVzhQbTdkcUNQc1lZSG1fbnJsRGtzbUp0RUFOZXNyeElTSmVWYkxKSlpEQkVfa3Z5OTRBb0VzUllTTUI5dXAzd2I3bTZ1VlA0V3FBNDVtYjhicG0xZw?oc=5",
       "source": "Crux Investor",
@@ -3233,6 +4292,19 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTFYemZfTXZLZGhubGNmZmJoV1Y1eHphWGtYejVTajZNakRsanMtSFZzS01vNWhZXzh3TmFId3BGT25uc0tPdi1QMWZoOW1TZ25taXh0cXFobVBOb2JlQmJ2ai1WamppWDYwTkRaeFZFaGZaeVhzbHcyYUtOU3BzdU5hZnFnb2htcmNxcktnWGdOTkVidkxfS1R1cFVQU05lZEZFZVVsbGl0a3ZMbFRhTnRUZVY?oc=5",
+      "source": "Bloomberg",
+      "pubDate": "2026-12-11T00:17:00+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "3 British Lithium Stocks With No Debt To Watch - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnRlVENid08zYUVuRGY2TVpoOExpN0ZDRXh4TXhCMWNVdHAzYmJMckpWRXZMcG1LTGg3QTVWblRzT095SW4wRS1ENmo3TjZub1dQek1yd2c4NXpvWkdMckZ5V1RFZHY5VFYtZmFQUG0zWk5wWXJRcGFoOVJHS2ViSURSVGhzNjl4ek93SXpaVDZVejBIbVQ4?oc=5",
       "source": "Yahoo Finance",
@@ -3334,6 +4406,20 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "포스코는 니켈·LG엔솔은 리튬…캐나다 핵심광물 공급망 진입 [비즈360] - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GWWVSbGFrVjlicTZ5ckhfc2swZ2NWOERUN01aZkdZa2k0NDkwT1lySnFsaklZNE1BTFZOY2pDM0hTR3FwQXNPZWhKSWxXd2JPTVZlT2d3?oc=5",
+      "source": "헤럴드경제",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "mineralIds": [
+        "li",
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Time to buy the dip in ASX lithium stocks? What 2027 could hold for lithium prices - Market Index",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlJuLU9odGI3emJRUEtoZHRJM1NLMU53MFJETVZVN19hVGpiWTdKQkFzNUpNZml5MHNCUHI0Zkw1c1Y2TTdxY1RyWjl2ajdwOXl1OFJxY3Znb0NlWU4zQTdfMGxGNklubXYxU3dSTWJ5bDJhSksyZFRlM3VNeFJIbDI4dDRqenkyN3g2dHBtZEk1VkhZeWVXTlJJZVIxXzdIbjJZUTJNZUVBTXhvbVFIdnhLSWFodmc2?oc=5",
       "source": "Market Index",
@@ -3371,6 +4457,19 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "Ero Copper (TSX:ERO) Halts Tucuma Production, Is The Stock A Bargain? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3JDUFE0eE84ZFlwXzNtLVhENjQyNE9maXNhVW5ZRi1KLXJORmNhSV9YN282WE4wNnV2YkRyU00wdnM3UFJabm5aZk5jdHViTHNBSVJyNXotV0NGOF9hTlJJbmQ2M3lTZTZGZGdNVGVoSUtGa2tUZHA2S2pnSkpadkhCTU5VTzg4RUpLUTh3ejlxUGM?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "2026-12-10T23:16:55+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "IBK증권, LS에코에너지 목표가↓…\"내년 고성장세 지속 전망\" - 매일경제 마켓",
@@ -3667,6 +4766,19 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
+    },
+    {
+      "title": "Copper price pulls back on strong dollar, worries of higher rates after US data - Kitco",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNDNtQnlNTXpWbXJid0pNQ3cwb1RCUS1BNjFaMFFwazVTMTA2TVFwLUxhSnI2MF9Ud3lqUTc1eHhGYUJjTFIxbDlLWWN0Nlg1bnVpSEVzSWtkdG9KeG1jZlNSNzZ1MFRLQm8xU0FYVjBTb25DZWcwNDZTWWdVaHN4aF8tdElNZzdZdFJQZ1FicXFTVDZBZmlqakJrMExBZHZrWmxqWGQ3emJ4YVZzZnU3eWV3VWY0a1NRZXc?oc=5",
+      "source": "Kitco",
+      "pubDate": "2026-12-10T19:45:09+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "AI Can’t Escape Copper’s Ancient Curse - Bloomberg.com",
@@ -4023,6 +5135,19 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "Why are manganese-rich olivines relatively rare? - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSW1uTlNsUkljNWZMOS1GazU4TC16NXF5OXFMRGZtNjV0Q2R3eURad2M0WHQ0VHNWN3NMZXNsQlhzRHBqS0dOd1hDYjlMY1ZMYmk3cEpGc3g5UEFZWWF4R1hhR0hiM0tuaFhpdFdRTmhqa2pnWmt5T3JScEVwNkthNzYyZkJWSmVsVWc?oc=5",
+      "source": "Britannica",
+      "pubDate": "2026-12-10T15:56:45+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Midwest Energy subsidiary to inaugurate NdFeB magnet plant in Dec - scanx.trade",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS25MZC1TNkpiajNKRVBhNGVocmY5cklYWFZLWXJTcW9TY0IzVVJqQTVlU1VtSEtEbHdEOUNGNDZYcERfRzEtUUtIamM4T00zYzZ1WWlpRk5xLXVJMy1rdlVqU0hNN1FLZUl0ZU0wU2hCUThRUHNQa0JKUGZyTXdDbnlHRkJqTHp0MWo2Wk8wWGJHT1V5S3JGZ3kwdndxTEZ5VFVMcUMtUTlieXNNUkYwNk9ONWNhWnc?oc=5",
       "source": "scanx.trade",
@@ -4292,6 +5417,24 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "5 Copper Stocks to Watch as Power Grid Demand Shapes the 2027 Outlook - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXJFVE5OTVNscTJRRlRuek41THczbzNtMVBZOGJEeVlnNVM2QWQ4NE5URU96RFZJOEJQVmtLY0E1d2EyUVpNUnNlRmtMVllfRFpmMFRPd1A3S2xaUXlleE5TZW9ydGdJaHlQRDdRbENOREJBeDBQeXRJV3FDT2hPbk5RVjY2THoydl9YRGRJZkNsWWZpM0E?oc=5",
+      "source": "Nasdaq",
+      "pubDate": "2026-12-10T13:29:00+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [
+        {
+          "label": "전력망",
+          "evidence": "Grid"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Trump Signs Legislation To Prevent Lithium-Ion Battery Fires - WRFA-LP 107.9 FM",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3R6SVFtaVowREpPRjVaU3VkelFWTC1qNDJLNEQxbE13TDZoajFZNlV4LVR2ZFNNSVNSSktOeFV3aWNZRlZFVWdKdTVFdnhBOVVZNy1PeWZqdXZ3OHd4X2dOQmVCRU9CdE5TRlZpVlN3aW5YZzdQaWwybHFBYkd0OUNjREEtQmFycE1xVw?oc=5",
       "source": "WRFA-LP 107.9 FM",
@@ -4406,6 +5549,37 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "Union Power Metals Confirms Historical Manganese Mineralization and Intersects Additional Carbonate Horizons at Michalová, Slovakia - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHRhN1NwNUZZUS1iUjRXbVZMMmRJSFgxX3JjeGt4ODZoSE83OU9TWjhQUXFnWC1GZnNueTJpNlBtcmhtX2V1dWtsc211eU5QR2FCTTV4RmlaV0tmWFJIR2JBTWZmUXdhbTBZOFAxWnE4U0c2RnNpSVN6Um0ySE5jVFpfYlNzSHNGX1c4QmhoTDl4WmU1Um12d0pJc3h1ajlRMzFldFhDY0daU29Z?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "2026-12-10T12:30:00+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "소재",
+          "evidence": "Carbonate"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Will FCX's Margins Hold Up Amid Rising Copper Production Costs? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMV9tWlNiMDlnbFQtWDNoWWJjQUVLUmdrcFRBUlBKNHFGSkRRZi1NakMzSDJKdHZlY1ZIRkVYb1EtWHdQX1JuNXlWZldkN3F3SWd1TEpzRHRkNzRSZmNGTjVqTDJka1FaQ2t5bURsUjBhSTlpTHZrY2s4Unk2SlNjZXpEV0JZeW4wRUliaXlwZ3pUOVZZ?oc=5",
+      "source": "Nasdaq",
+      "pubDate": "2026-12-10T12:29:00+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "President Trump signs lithium-ion battery safety act for e-bikes, e-scooters - News12 | New Jersey",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNemk4d0RFdDZsdnd3RmZFcldpaC1LV01Vb2V5ekhZbVdpMmVLREtxX1FSTmhjZ2k3UE80U2hkUlp2NE94dTI1aE1MV3dRbThYMmhjYUJDSHZpakpzSGEtN1VxcG56UmpVeFVnQ2tsTkl4WDdSQi1qZmRrdC1XV0p4YXdqR3VueXNsZDRMQ3U1RFp2OVZseVBPbWlLcjNGWXVBclJhaFBjbw?oc=5",
       "source": "News12 | New Jersey",
@@ -4489,6 +5663,24 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
+    },
+    {
+      "title": "President Trump Signs Lithium Ion Battery Safety Act For E Bikes E Scooters - News12 | Long Island",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNDh5X0VSZ3NjaXNSZVBOV1VFTnl6RzByS2tRQ0FfYnJ6ektIM3pURFBCQXJoVlpncTJnXzdxcWN6aHRZVnV0dnhtcWxvQW9fNzZtUGlLY0pvLVUxWndkYWdfQVlDQlVwSnlxa3lZczdKcFQtOVpSR0ZsOVZhdS1XMHU1NDRMdUZXeHBCa2c5Y1UzaHB6OGVtVnU5T2FrRUQwYmdwZm5CWFN6YmFjLVNEdFRYeXhxVVNCWW9uU1BNTXlaazk4alc1YnhpUWNiNUY3N2Nxag?oc=5",
+      "source": "News12 | Long Island",
+      "pubDate": "2026-12-10T11:50:51+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "Battery"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "Cobalt Haze Nails Are The Fresh Manicure Trend Set To Dominate 2027: 5 Designs To Start Wearing Now - ELLE",
@@ -4755,7 +5947,8 @@
       "source": "Business Insider Africa",
       "pubDate": "2026-12-10T09:01:00+00:00",
       "mineralIds": [
-        "co"
+        "co",
+        "cu"
       ],
       "markets": [],
       "stages": [
@@ -4991,6 +6184,45 @@
       ],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "Nouveau Monde Graphite Stock Price Forecast. Should You Buy NMG? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05WjcxVk9DdzFzMWpUSlJXS2pPYUV6T2NzQkRZdEhOcXpaUUFOdTRGdm9zaFN1bllhNE52Q085akpOa3BySjhZ?oc=5",
+      "source": "StockInvest.us",
+      "pubDate": "2026-12-10T08:00:00+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Cobalt Blue Holdings Stock Price Forecast. Should You Buy COB.AX? - StockInvest.us",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vVWJINHVTaU9fYlkwZEhVdzdtRS1VdGNONTBjZzZGTE1aaVVza3YzQjhtZHotVGU2YjgyYS1oLVd3N2Vqbzc3WUN4NA?oc=5",
+      "source": "StockInvest.us",
+      "pubDate": "2026-12-10T08:00:00+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJSXpTUnotM0JFSkVCNmttdFZCNDM2cnVQM2EtTGMtNGdYMFFBWnpLMWZlQ05HY0M2b3M1bmFobHdFcTNfYW5Ldl9sQlBuRnhzUV9NekgtYmh6RkJmVEdZXzJIN3RnUE0?oc=5",
+      "source": "다나와 자동차",
+      "pubDate": "2026-12-10T08:00:00+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "신동화 구리시장, 구리시노인복지관서 ‘시민 공감 로드체킹’…급식 봉사·현장 소통 - 경기신문",
@@ -5720,6 +6952,19 @@
       "firstSeenAt": "2026-12-10T10:24:31.510567+00:00"
     },
     {
+      "title": "[코리아 테크 페스티벌] 급속충전 열부하 40% 저감…삼성SDI 차세대 전지 공개 - 파이낸셜포스트",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10WEVmZXc2TEtnZWZWdVU2bGJKM25XQ3BLd0NQZGt2ZDBmeTBzQUJJWEVUR2dVVHhIdHJHaUhLenZkYS1RQlU0RlZvRnZneWNsYXFGZktkOVlGRi1rYTlNMExia3pYd1lnVVp5UTN3QzdfRUdu?oc=5",
+      "source": "파이낸셜포스트",
+      "pubDate": "2026-12-10T02:38:45+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "India's Rare Earth Magnet Push: Closing the Neodymium-Praseodymium Gap - The Policy Edge",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV1p6ZVNGLTI0UndHY3VLVGM5Y2toMnlsM05mbnRJVWFMenBjN3luWGtob0JheWU3V1RvNXkwa29IMGtIREJ4b00yVzNreTdyOGp4VnExclVuNlRyUVFKczExTUZicnB5dV9DcGMxVWNMREZxejJSM0tIeWptV1FMcThPLTVpSWhleG1SdW0yTGNWRjUxZlQyNldWcEE?oc=5",
       "source": "The Policy Edge",
@@ -5872,6 +7117,24 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "\"고용량·급속충전·장수명에 안전성까지\"...삼성SDI, 각형 배터리 기술로 대통령상 - 소비자경제",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zNHMzSjFIVHZ2WUNyOFU3QXJFVFZUc2hLVWh0RjlpTjdHOUZOMV9EbkwwcEdqak1xV2hRV1pVZnNUU0V5Tm1tektoRnkzZHhtbHJaVW4xdUFVVU9iSEdiYVExSTlEVFYycG1v?oc=5",
+      "source": "소비자경제",
+      "pubDate": "2026-12-10T02:06:38+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "배터리"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "EU, 중국 공급망 의존도 낮춘다…영구자석·인버터부터 무역 대응 강화 - 뉴스워커",
@@ -6103,6 +7366,37 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "방산 공급망 재편 속 국내 방산업계가 주목해야 할 방향 - 패트론타임스",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9USmU0dkJxYy1NNFl6U2txUE1HSE5saVA3bG13Nlc1enNIUk5oS293VGhRTC15OHhPZjFJOVVUTUY3eHpvaWNiSEU1bk42bWNJNWk4?oc=5",
+      "source": "패트론타임스",
+      "pubDate": "2026-12-10T00:25:30+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Atalaya Mining Copper (LSE:ATYM) Stock Still Looks Below Fair Value - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1J5bDlZNVZuZ1BJSldYSlpiV1paRmFBcWhVRy1pRU9vSlc4czh3U3dVM05kZ1gyNnhSRGlkbFI5MktnSHlCdkpZaEJ1Q3NyRWlaVkY5a2JuVXpWTVEwT2lFLXNhV1BuX0lXZjIxcFdidWFqYkhsVDNaQWlZVGYyVnFQTTVSQzZxT2M1X2V2SzQ2S0FvNHY3XzBBZw?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "2026-12-10T00:19:00+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "Mining"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "인도네시아 니켈 감산에도 가격 제자리…공급 과잉 여전 - 한국경제",
@@ -6422,6 +7716,19 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "Best Graphite-Infused Mattress of 2026: 5 Top Picks From 40+ Tested Mattresses - eachnight",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MRHlhT043bHhscHRSeWpoVEVJbzZfRUc4b1YzbzRkNDhaNUpOMjdFbHdZUmEtT2tmR2MyOEVLS0ZXaXQ3QldOcHZHN19KTWVNVnN3aFVzWjV3RzJGUE9yYkFVdFIwTEEtRmdrS09DaFE2TVFpNGoyQQ?oc=5",
+      "source": "eachnight",
+      "pubDate": "2026-12-09T22:05:00+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Objections Arise To Verizon's Plans To Discontinue Copper Wire Phone Service On Nantucket - Nantucket Current",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ2Zya1l1emk2M08yZjd2VEJpcXY3YmVBNjYzV2V5dmVtMDkxR1gzTEtObUloR3VFUmpFU3pWaDFJaks3TG9sVlFjVHBjVkF1Z2UxLThIYlRuckVDWU42MGpGUXVOaG4wS3gyY1hiUk1pTXl5WUJjOEVtRFBRVFQ4TTlUM3k2TS1oUzNKNzJQUDJpQXg3c1pjWTVjakhxVGNPcjMzVUZGQ2tKVGZ5VFlaTjhLLTBmdTZLRnR0ZnNVWQ?oc=5",
       "source": "Nantucket Current",
@@ -6575,6 +7882,24 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-10T10:24:31.510567+00:00"
+    },
+    {
+      "title": "노르웨이 해저 구리 품위, 육상 광산 웃돌아 - 뉴스 및 통계 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQTNwUk1HQWNIVzJDb3dMMjRuWExhS0JCQ1BhVUZtdEVtdFJFa2oxZnJoZ2JwS240bnQzQUFrUG5kU0lJRy1tQjZZS24ya2tKV3BUM29JcERDbXJiYnNZVVk2UExHNWQzQTdVM3hCUWhGMThBVG9helAxQjkwQjVabzFEZWtUaUFtREVCclFEQUMzZ2gwV01yZDZ4TloxdF9oaXhBbVdJcw?oc=5",
+      "source": "IndexBox",
+      "pubDate": "2026-12-09T20:41:31+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "광산"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack - Dark Reading",
@@ -7766,6 +9091,19 @@
       "firstSeenAt": "2026-12-10T10:24:31.510567+00:00"
     },
     {
+      "title": "First Canadian Graphite Commences Phase III Diamond Drilling at Lac Guéret South’s Zone 13 - Resource World Magazine",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWlJ5cE5mSFI0akdHbzJUNWtVWk5FNDhDd2VsZVdKVUExTlVxSUJNVG1nWHRlM25iQzVmamQzU0F6ZVRhUERJbEVqY0pXMUN5Z2xKRkFvUkpXeUlKLVhjblRua0pfX0kxOVVZRGxoSVpVcHFwc0lQRUE0dGdVMVdMRThfZUhlbjhLc0sxdlg4dDJVYjZ1LUotN2xWeFBYYWVzQ3VDcGEzMXNuZHFTeGJEbW9LeE5lREE?oc=5",
+      "source": "Resource World Magazine",
+      "pubDate": "2026-12-09T12:42:49+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Rio Tinto Makes Multibillion-Dollar Copper Bet As AI Fuels Demand - Benzinga",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZDQtTTJiWjZ6MjBaZXM3R2lpbUlxRWlVLWYwcUpkLUstUjBiWHJMN3ctellfQUN2ODdWYUoyWlFqcUNjaGdYb2g4T1kxODBnVUJ0dkI0NlZJc3AtYnJrellwYWV4aGx3dkNVQUNYZTZrZjJ2S2daS0RYOEVRbWZtY01zTVYwZDJJcWFOUHBYMG9xdHZEeFYybFNsWE92R0dSQjlNdm11SUw4bW41aDVDd2tOZlFnc1dxVWNUbTZOMHo?oc=5",
       "source": "Benzinga",
@@ -8261,6 +9599,19 @@
       "firstSeenAt": "2026-12-10T10:24:31.510567+00:00"
     },
     {
+      "title": "탄소 흑연 링 시장의 최신 전망: 2026년 1억 2,700만 달러 규모, 성장률 5.2% 전망｜QYResearch - note",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TUHlDbmM2TmJVQjNSeUM5djBVU2RWTEoyWFVoOXJEeGZLMm5UN0R3YzZGWHR6Ty1rYVUwUmY3UFBuWklILVFuWnpPT3dPLXptM0FPeFU5bXZ2Rnpod0V3?oc=5",
+      "source": "note",
+      "pubDate": "2026-12-09T10:00:00+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Kodal Minerals generates $140m in lithium revenue - One2One Investor Forum - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDJkR1hBQkJTclBmc3EzS3pVSDZyWExFVmJBZW9rRVhyQi1mV01UbDhJaEt1cnl2UTBONFZGSEhoVzBVQm9LckZERHNFbjhsbDdoeHo3blVZcnVROWt3cjNURFpGcFg0eEtFOERDZVlLUkpEd3FLYU5BdHFLVzBHTUJtU2YwSXJITktNVA?oc=5",
       "source": "Yahoo Finance",
@@ -8494,7 +9845,8 @@
       "source": "포인트데일리",
       "pubDate": "2026-12-09T08:19:42+00:00",
       "mineralIds": [
-        "graphite"
+        "graphite",
+        "ni"
       ],
       "markets": [
         {
@@ -8735,6 +10087,24 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "Ontario Bill to Speed Mine Approvals Builds on Framework Covering Canada Nickel's Crawford Project - Crux Investor",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZmpFWGduYmg4bG54aDBEMHN6SWtZUVU5aGtteVQ1bWZManhLSmdraUFta3VxQWtyaXdIcEJzeHlhR3BUXy1MM2RfTGJ6V0hOWGJNNmZDRkI1S1QtUjh1T1NnMmkyMGd4Ym1ONUZTTlJJWl8tNlY5Vk5vdkZ4ZW44SjVMWmY5SEZGeUFvR1dhUE9PM1dBemUzNmxpZW93X0J3clAtTGpFWE4zWE9CUkNTb2VzTEFFTjVWbmVacklIOTM1aThZajc0T0M2enI?oc=5",
+      "source": "Crux Investor",
+      "pubDate": "2026-12-09T08:00:00+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "Mine"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "삼성SDI, 차세대 각형 배터리 기술…대한민국 기술대상 대통령상 수상 - 뉴스투데이",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vaXQ2eUZROFJycU1rZkt5YU02OHl0M0U2eGJHUUlvTWFZLXBNNmxKTkhhT3hka3BSQnhfUzZPWkdzbHFSV3J3NnduNFJqcHpmX1F1QjlsMUJDYy1LUkE?oc=5",
       "source": "뉴스투데이",
@@ -8822,6 +10192,24 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-10T10:24:31.510567+00:00"
+    },
+    {
+      "title": "EU, 역내 재활용에 1.3배 가점···포스코·성일하이텍 ‘비상’ - 시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tWUJraUU1YnhDRlRySkJnSENsN0F3T0hRM0pSYlVRU1NWOS1qSmoyT1N2bVdxekpCd2RRbU8zQVRGNzFuaEx2cWlIRW4wZzFwZlUtWTBqZE1nNGdpNU5Lc3pjNlBObXFTWnBIaldkUlZhZ9IBdkFVX3lxTE00RTFwaW1xTldPcWxtSU1kZTdlcnpuLWJyWVNjN21OUzJzdW1aaUlxTEYtWVUzeHBFb0I0OWt2RGxiN09GVVh3cXhnemQxSkpDOUxqcmZQS2tlVTlIUExibEZfWWF3NUhBaUVtZmNQNHZhTGRqNEE?oc=5",
+      "source": "시사저널e",
+      "pubDate": "2026-12-09T07:38:01+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "재활용",
+          "evidence": "재활용"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "US copper imports surge to record in October, set annual high in 10 months - Reuters",
@@ -9008,6 +10396,24 @@
       "firstSeenAt": "2026-12-10T10:24:31.510567+00:00"
     },
     {
+      "title": "Rio Tinto plans $2.9bn extension of Utah copper mine through 2041 - Mining Weekly",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXNUMHkxM2NPREhzOWlzcFkzUXduWDRJN01TcHpBRVE2Yk0yNGllcmFHcWJsaS15dWlVNjdILVh6czdJWUVaV2phLVUtSkdFT1czRE9ob3ZEaEdjTm1lR1pBeTlzQzYyRGM5b2FIYVRMdk9qYm5VYVhEMTQyaDl0bEFzZENQNnlZT1pEWEJvSGdudndBMkJNdkdsT1RXVURtU2xvN0dXTExwZmQ2RlJBZ1RETXpTVHJHYkE?oc=5",
+      "source": "Mining Weekly",
+      "pubDate": "2026-12-09T06:49:00+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "채굴",
+          "evidence": "mine"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Indonesia tames nickel output but fails to lift prices, Reuters column says - Mining Weekly",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObTVLTjFuQW80LTQ0OGNHcFY2bmJWZ0RIMTNzYkdqOC1idkl4cGlfX3dkRXF0TzJBVXdSVXBGTE9CUzJhLV9MN3pZWk1LUEo3ck14VXJVaVgzaUFoSHJuRlBIdVBSWjkxN0xzdVo3U3BvUGlDTGhLZWdGTDJkdXVGWXhDRjFqcFBZTEFfRDkxdXM3T2xBQ0lfUHpUOEhjcXd3dkdja3J6c0pEaGlYNXl6Sk9HZXBKb2s0dlNUZnpobw?oc=5",
       "source": "Mining Weekly",
@@ -9078,6 +10484,19 @@
       "firstSeenAt": "2026-12-09T06:45:52.271482+00:00"
     },
     {
+      "title": "특수 합성 흑연 시장 규모는 2026년 15억 8,900만 달러, 성장률 2.9%로 확대 전망｜QYResearch - note",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zNVIxenVnNzJ6UGFGZ2lQOTZjZTlNQTJaQjYzcE5RX1NERk16enJXMVpOcGY3ZGRYUUpnQlc3dlVtdTU5TEJJYjlGQzZoeDVXVjlOTm05TTFtelZkU1hF?oc=5",
+      "source": "note",
+      "pubDate": "2026-12-09T06:22:11+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Focus Graphite: Can High-Grade Canadian Graphite Reduce North America's Reliance on China? - The Globe and Mail",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRkdaZkItSUdwdXdiNEx1SXUxcHp0djQ3eDliay1maWFWNjRBNHZtWEItY2laenNSZlBZT2xDV3JrWW9XTFFVLU5Dd0tjY3IwMzJZSFY5SXFyMklEZGtIaHZySXpYMFhvSUNIajZ0azBydmxWQ2FrSTNJVzhXVkRlRnpRYWljakMzMlp4UmZaNzlVb1RUbUJsQXd4MUhfbzB6ckdwUUdWYWhSSGVPeHQyOFp3ZVdxeVJKbG43a2RRdDU2UnN0dGU0aDNYcW0tbWJzaFVYR0FvaktiaTNwdVkxUm10MDRGXzIwdFJKaGZSVjhHMHhVZzVVSGpUNHFNYmROUUE?oc=5",
       "source": "The Globe and Mail",
@@ -9120,6 +10539,19 @@
       ],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-09T06:45:52.271482+00:00"
+    },
+    {
+      "title": "A Cobalt Cardigan Is An Easy Everyday Layer And M&S’s 100% Merino Wool Style Brightens Any Winter Outfit - Yahoo Life UK",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeDh1RVBkNXQzekx2OWVwY3dONkIwOF94N3kwS1FEaVN3cm96TldubjV6QjFwTGg1RGd0dTBJWnNQYmVFYUxpV0FXNXNrVU5oSDFYUTd2dEpfaE8wSzlnbGFKTlgyMDhGUHNIdFMtbVpYVmZoOXNUX2VEQUJxcHJYVHBFMA?oc=5",
+      "source": "Yahoo Life UK",
+      "pubDate": "2026-12-09T06:00:00+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "삼성SDI, 차세대 각형 배터리 기술로 대통령상…고에너지밀도·안전성 동시 확보 - 이코노미사이언스",
@@ -9656,6 +11088,19 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "초고출력 흑연 전극 시장 규모 분석 보고서: 2026년 70억 4,500만 달러 도달 전망｜QYResearch - note",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CRWJXVUxHWmRZN2Y3aW1Ud2FUN0ZyblZ3Q3hvM25henJvXzZscDM5T2Z6M1luS1JpWG5OU0tUUEJCaktocE03SF85N3hLQ1BHeFBFOExVS0FsSXhCOWNv?oc=5",
+      "source": "note",
+      "pubDate": "2026-12-09T03:45:33+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "폭우로 토르의 세길롤라 생산 전망 하향 - Shanghai Metals Market",
       "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNVlJpNE5rNnFjVDVEY0xKYXdSUUtvbHV5WkZ0VHQ0ZmRmWHR4cV9EOFVndTdVYXJTaTRuNF81QWRXd0ZIVjNZaHpPZExPd0h4eG9FWTd4aVUzWktNdVA4WnFDOHg0TjVGc2RrbHQ1b2VBUzNnd1ZySkl5bnI3dHpOMnVKVmR3NXNnRGFoU1NZVU5OWWdDMzhibEIxVm5HY3BvbEticHpQcXJweFhrMjZQYTJ3MEFTY3FPU0pPZ0k0dEM4eXo3NWU3NENjWnBzd0xRNnRucG1KNGQ1al91cjdpYXREa0ZzTmROdFQwUThsM1JIOW9QdEdmZUJvY2F6eTVtYkJXbGhJR3RlRXRtcE1FMlhpdmtlOEtYQk85M3VRVUE5QlBUWnhyU0xweTNhbUdBVFpHTVdYZGNXd3ZqWlJsUkZwNWYwVG9kNklJ?oc=5",
       "source": "Shanghai Metals Market",
@@ -10054,6 +11499,19 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-09T06:45:52.271482+00:00"
+    },
+    {
+      "title": "통상교섭본부장, G7 핵심광물 장관들과 공급망 다변화 협력 논의 - KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93Sjc4QXlRaXRMQVBmdl9UamEwLU1DalVUTEZYbUlSUUZyelh4ZkpHOVFoaDBxWEpYaks3MnZ3ZVl6cTdzNW5ROXlPaDFFVFBCZnk4MXRVVngtY1FuRTAtLUFiM0ZraW9UdERYYTY1SHFTQQ?oc=5",
+      "source": "KB Think",
+      "pubDate": "2026-12-09T02:00:01+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "G7, 핵심광물 공급망 다변화 속도…한국도 국제 공조 강화 - 전기신문",
@@ -12097,6 +13555,24 @@
       "firstSeenAt": "2026-12-10T10:24:31.510567+00:00"
     },
     {
+      "title": "Hyderabad's IRP Infra Tech to Build India's Rare Earth Magnet Mega Project With U.S. Partner BaRupOn - The Detroit News",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSkxfTHZ3MTZJMlpXWlNDaGZLRHN2VElnV2VJM2IwUlp5cjB4Rlo4QXZXT2FQR2pLMGpxeW1lYkZXeGRmTTFMWExaanZNODZ5eFBTWDIwQWJYT2hNRWhlWE5LYTdqMklJN3FwbXNoWVNnNkFxZldsbjJjTnBERDQ1SXh5b0traTdUYkpzbEVYRDZtWFhvc3pua1Fqa0FtNExFRnlwbjFRRk1PdDc3c0ltQWpqNUtlS3Rnc0lwX0k0UFR1eWpFUlBubmZTbV9Wbi1NM2xmZlpDNXpYWWZmN3V3dFRxWDkxRzdq?oc=5",
+      "source": "The Detroit News",
+      "pubDate": "2026-12-08T19:02:44+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "부품",
+          "evidence": "Magnet"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "美, 글렌코어·퍼스트퀀텀과 구리 제련소 건설 협의 - 글로벌이코노믹",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGo2X2FVTjNjS2U1cUd4ckVJY1lZUFpDdjBONW1SREU0SFk4WWUydmJLcHpJend6M0ZIdDNfVGl4X2JEY0cza0RtbmkwdXJLSTZ0MDBiNWZucHQyWTdPUzlTS2dXaEF5MUlGVlJSUzZzZ0x0RkhWaVBXTFhkb0hiamZn?oc=5",
       "source": "글로벌이코노믹",
@@ -13198,6 +14674,19 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "국립한밭대 손수빈 대학원생, 국제화학공학 심포지엄 우수 구두발표상 수상 - 뉴스충청인",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94ZWg0VGRqc0VIckg2S1Q0eGhtS2JKODlaQWdNeDNsSVNnYUJ3dFdSeGRfdlQ1aFVWYmZsY2tVa3l4cnZOYUE?oc=5",
+      "source": "뉴스충청인",
+      "pubDate": "2026-12-08T12:59:00+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "French Lithium Project Aims to Power 800,000 EVs Annually - Fuel Cells Works",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZk0zSndHQUszTG9Wdm1SU0J0dnFJQXpGVnA4TEtlOXpWLWt3dFctaFlPRHEyLWtzdmFUYi1nb2tDcTJ1YjFHWXhDenRabzFvY3VCa1pndHg3NFh4R19odkhWZk9iSzJVQWsyckpUcURMa0ZHaGx3RGczRUF5NUxObVhkWHY2SFF4Yl9naHE5WDdvNFVkNnNVOG9lZ1JWanhhT1RCc1FuN1hOTXNCWVZ2SGdJWWNUOW1TZFBUdGdsRGF1Y09UYjEyUXVPUVE4aDJmZmxFZVI1SDV6aHgxYVh5OGhfMkM?oc=5",
       "source": "Fuel Cells Works",
@@ -14074,6 +15563,32 @@
       "firstSeenAt": "2026-12-11T11:34:27.218259+00:00"
     },
     {
+      "title": "가정연합 구리가정교회, ‘2026 사랑의 배깍두기 나눔 행사’ 개최 - 경인종합일보",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fQnBobVRIVW92Q2dMLWJxLUVGeFJPa2QxNEtRanFrcm54ZThIQzRESmV1dmE3amJ3UGFWREIxVmNqYzRlcDRMWHRWRjRGa0kxM1Bjc2hQdmpYdXIzVDFNR3FocDNMOTE0YlVHMkFn0gFyQVVfeXFMTlVSMENfdFN5d3d5NFM0eHRXeEFEZ2Zjd000dDh1UWd3VWE4dE84NFdKZlNyNTE5UFExOUJBY2tqY0JWdkJGaXBaLVFfQzVFU2dnS0R5OVRrOWlHM041VEx1dGFqNmZaTmdYV0J5d3BtQUJn?oc=5",
+      "source": "경인종합일보",
+      "pubDate": "2026-12-08T08:00:00+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Conductive ceramics - Superconductors, Applications, Properties - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vUmpaSDJUTURpTGpHMVRweEF3TmpuZ01ZV3d0YjFBME51c0xCUXl3VFBtS2xycVJMY1JnSDRXenRYdmI1bFNTU3hEczlDSnp6OWwteWRpaW5Halk3cGUxLXVVbEs4TkpiZi1scDduMjhNMldnUGwwTzRudk5wQQ?oc=5",
+      "source": "Britannica",
+      "pubDate": "2026-12-08T08:00:00+00:00",
+      "mineralIds": [
+        "lree"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "구미시, ‘이차전지 소재공정지원센터’ 가동...소재부터 셀 검증까지 원스톱 지원 - 글로벌경제신문",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkcjEzd213T25ndl9nWXhka1JORUYyY1hHLTlrY2ZVQXdaYzJkNnduRTJsU0lzX0hSTnV4LVhiemQ0MVRNQ1daWjNMeGIzX3Rud0k4NXhacEVWQVo5T25YV2tnU2VsYlg1a19jbi11SDnSAXBBVV95cUxQZHIxM3dtd09uZ3ZfZ1l4ZGtSTkVGMmNYRy05a2NmVUF3WmMyZDZ3bkUybFNJc19IUk51eC1YYnpkNDFUTUNXWlozTHhiM190bndJODV4WnBFVkFaOU9uWFdrZ1NlbGJYNWtfY24tdUg5?oc=5",
       "source": "글로벌경제신문",
@@ -14229,6 +15744,24 @@
       ],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-08T07:43:30.208724+00:00"
+    },
+    {
+      "title": "中 제련소 증설의 역설…구리 제련수수료 사상 첫 마이너스 가나 - 마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDSVc4RTJabHFNbmpBRlVKaTljZjRycFMyVmx2NERzeEhkQjlGRXpLUVRFZk1RdFgwZmhLSC1nTmNpeW8teThPVG1FbFc2U3R6a0tqMGhBRkxMdzdZVmVnVjNiR3RVb0RDREJoZjFYblRZNms?oc=5",
+      "source": "마켓인",
+      "pubDate": "2026-12-08T07:18:04+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "제련·정제",
+          "evidence": "제련"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "Albemarle Scraps Kemerton Lithium Restart, Signals Major Strategic Shift - ChemAnalyst",
@@ -17511,6 +19044,63 @@
       "firstSeenAt": "2026-12-10T10:24:31.510567+00:00"
     },
     {
+      "title": "대한민국 코발트 전구체 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajJkR2huSmZTMml5WS1keTRmSWNZaE9INUZDU3AzWnNYbGlsYWhCUmdMX3BPMU85Y3h5VHFzelN4Sjd0M1h5VGFXYU1mTXpTYWpCRVdOcEg3RjJkMEl0UVZJQnRzSUpBa3FpMVl3NEoxS3hwdTBwS09tX1V4ZFA3SG5fTTI5cFNVU2Y3dks3M1dSbXc3ejY4MmZJaXRKZFZiTkM3bXpTZ0Y3MHFuOTFZVExB?oc=5",
+      "source": "IndexBox",
+      "pubDate": "2026-12-07T08:00:00+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "대한민국 황산칼슘 건조제 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHBKNUh4V00zYkROVjItYlhuR3BnNjZHUzJOdTVqa2J2US1HUXFyUnNJN1V0VjVyNjgzNG5ZSllpYndlTWI5Q2ZReGp0dlAzVDZUZmtuanJUZ1c4cjJsTlppa192QUxTVG04cDh3VDhQMHpZRmtJN01jVGZVQVNWam1YUkltamtLVzBTeENZbFdacmNHOWhKdVZJYWRRX0JwRzhnV2Jyd2owVDJlZ01lQlc3UmJGMGNRenpHWHVJWQ?oc=5",
+      "source": "IndexBox",
+      "pubDate": "2026-12-07T08:00:00+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "소재",
+          "evidence": "황산"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "대한민국 니켈-몰리브덴 복합재 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ0VxNDc3RWVFaG93eDFtZ0N6OWlRaTdNY2pEc09ralJRaldhUkJ3ZE9FVkx1eTR0VTJLQTVtUUMzMUtraWMtSVFCNHh5LS1Tcl9XekF2NGw4WGlMX1QwVlRlT05INUJWUDBrRnBndTRaSk5fQ21uRDU0NFZmdkwzOTNuME93Rll2dXdvVVhUcEU4YU51ZmQ4SXBCUGw0ZWdudExMOFcyTTV2RGl6Ymh6UGFQU3ktUEZPSEVseGFBckpBZw?oc=5",
+      "source": "IndexBox",
+      "pubDate": "2026-12-07T08:00:00+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "대한민국 야금용 흑연 도가니 시장: 규모, 동향 및 2035까지의 예측 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTBaTmRNSWlHd3NVVW5DYno0RHV1YkVsaS1OQi1odDFURDg5RE9sbGpOX0FEWGh1OTJFbG5uSUlKdjJSSGJpX0pKSGZ2MEQ0SkxmemxUM0ZWNjlGOFNrWnJBdl80d0lnQl9xQndoT3EzSXE4WHRsd0pOMDRfd2FfZVJ4a1R5YmdpbWpVeVpFdzR6THJhSDJyejNkSFpnbGRjS3NmMWNTTGpSZWFIWjE0TEJPUmJRb1JlMWdNUm5wbl9jbnlKUmpWRw?oc=5",
+      "source": "IndexBox",
+      "pubDate": "2026-12-07T08:00:00+00:00",
+      "mineralIds": [
+        "graphite"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "학생과 시민들이 차기 교육장 추천 …구리남양주교육장 임용추천 면접심사 실시 - 경기신문",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVMFptWVhaYTJzaU9CUXNpdVBVNFZhMGt5cXphR1FQT0tKR1c3LXExZ3JBVWZRdnd0WDdHNS1BWWJ3UnNLN0VJdnJrWDc4SDc3azZzR2E5bTZoSVJtVHJBMlZn?oc=5",
       "source": "경기신문",
@@ -19750,6 +21340,24 @@
       "firstSeenAt": "2026-12-07T03:30:18.919208+00:00"
     },
     {
+      "title": "MHP urges safety for National Impaired Driving Prevention Month - NBC Montana",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3RrMlljcC1NaUVuTGRqaHBRRTNtT1ZoOVJoRm10RmRta2ZuTWh1QUxxdnpjY1FUdHM0ckpXRUlSMnMxQllIUDluMjNVSlB2M2VhTzMyMFNLV01Hd2NMRlBEUnBBMlEyb0YtelZvekJabmhFZnpOZDR1ZjhfNlV4Y2Vac2hZeDJ6NkRfOWlyRDNOUmgxYVB4emR5UTFJMHI2d1dBZ0lB?oc=5",
+      "source": "NBC Montana",
+      "pubDate": "2026-12-06T09:04:26+00:00",
+      "mineralIds": [
+        "ni"
+      ],
+      "markets": [],
+      "stages": [
+        {
+          "label": "제련·정제",
+          "evidence": "MHP"
+        }
+      ],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack - NPR",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVd2QWZHUWEyTjFGUG9hM3NONXdGdXI5WFlNQ2kxS1UzSk0ySnVzLVZ0M0lQTVYwd0YxUER3cmhvUHdUbElocnFDVWxqek51UnpySGRfWGt4Unh2N0xYUE5NZ3dMN1pxY2JUaW04Q3hnZzEtUGl5WlE5Q0ppQXprelc3cDNiU0hFNlpOMFlvTDdtRE14M0RVUzgxNlVkczdaUS1mV2Z0aTlyTEVvclJVckNCQQ?oc=5",
       "source": "NPR",
@@ -19905,6 +21513,24 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "DR Congo halts global cobalt exports in potential blow to battery-making operations - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnhVMzJlWWNSSVBWalFrZC1CV05VTm81S21GRk1lajUweWdLOGlhT0ROUTN2a2xqcXBXSXZ1MWpTNV8yQThEcGtkdE42aW9aQXh5eFhuUWZBMGtjWk9GdGxzU3o4N3BBWW02a29RQUs0am53dVlXU2xSUE9obTc3VmNTS2RIX0ZFOGNpcm5DcHM1cDRPNTJwZ05ic2txcnc?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "2026-12-06T07:08:00+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [
+        {
+          "label": "배터리",
+          "evidence": "battery"
+        }
+      ],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "Graphite Protocol USD (GP25241-USD) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
@@ -20489,6 +22115,19 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-09T06:45:52.271482+00:00"
+    },
+    {
+      "title": "캐나다 | 장보기부터 여행까지… 2027년 캐나다 최고의 신용카드는 - 밴쿠버 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zM2k0RTkxUHRaZVJYUzlETUkxMWM4djZOMXlaUUhFM050ZUtXY2Q0SHNhQXhMUmM1SEdDU2RvREp3dmdNcUhGOS1QWjdON0JlZXVxbk52TkFidHNQTkVSRTEzSy1jbThtbjNJZWhSN2pzQlFOY28w?oc=5",
+      "source": "밴쿠버 중앙일보",
+      "pubDate": "2026-12-05T17:40:57+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "근관용 수동 파일 시장 2035년 전망: 근관 치료 증가와 니켈-티타늄 채택이 성장 견인 - 뉴스 및 통계 - IndexBox",
@@ -21943,6 +23582,19 @@
       "firstSeenAt": "2026-12-05T03:38:52.112574+00:00"
     },
     {
+      "title": "스마트폰부터 전투기까지…'산업의 비타민' 희토류의 비밀 [핫쿨기술] - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2JpTXpjbWM3Z1pMYTVhdUd4TzJWaTlGNWxrRHpDQTREQTcyTWVSbERUX3ZuRW52MlJRR2RzaUJUQW1LR0pqS1psSUpVUDRKSzhBU1FzYXljcE1zbF9MeG1NaGtGSWJXZUQ3T2ZTZ2VnSUI1NDFOaDdsNG1ibVdIcg?oc=5",
+      "source": "이데일리",
+      "pubDate": "2026-12-04T20:00:04+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "호주 제련·일본 자석·동남아 원료…희토류 '탈중국' 퍼즐 맞추려면[핫쿨기술] - 이데일리",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTl80czBhcGllZ3BGc2pGSVlLaWl6RmVxbTlyQjJJVkttT1BSa0c5ZWtPTERxUUdvSWpjcFY4ZGVSRTNoMkJLbUpjZ2RyMzJ0c1JmQXdMUXlfeTZGc3puNGlMaHNKX01sMldEWkk4d1Q3WnYwb0piVVpJbTBuWkV0NQ?oc=5",
       "source": "이데일리",
@@ -22913,6 +24565,19 @@
       ],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-05T03:38:52.112574+00:00"
+    },
+    {
+      "title": "구리시 숙원 ‘GTX-E 구리역·6호선 연장’ 제5차 국가철도망 계획안 반영 - 경기일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KQ21qdmVtdE5WU25TTHZhVFNVYm9Rc0w4YUp2ZXFvWmQxRlJPd3RSdGhmbTVRMklIX0gtaDB2OUU2c1RSMnpaMUtiTnBPZ3d1eFNRZUg2RjNwR2M?oc=5",
+      "source": "경기일보",
+      "pubDate": "2026-12-04T10:43:39+00:00",
+      "mineralIds": [
+        "cu"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "Copper Quest Announces Results from Annual General Meeting of Shareholders - Yahoo Finance",
@@ -28699,6 +30364,32 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "Lithium - Department of Energy (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fRWVKcDNUeGdSeE82cU1fUFVjLUZtSUdSYVRLT3hQa054Z3BqZ3NNRFNCcW9XcnloUlZMTEd2UDhZY21hX3M5cFFEOGkwMXFZT1FpNWlXeGgyZw?oc=5",
+      "source": "Department of Energy (.gov)",
+      "pubDate": "2026-12-03T08:00:00+00:00",
+      "mineralIds": [
+        "li"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
+      "title": "Azure Cobalt 200 VMs: Up to 50% Faster, GA Nov. 17 - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcF9KSkV2bWNMYUN2T0RzdnZqM294S1lvX2I3dXJtWkotS0Z2NTBGSUlPYWQ2SHlnblZHM055OVJaSEh0bUlTNndreGNtaVZad3NDZ3RVS2VYWEU4amVJUjMtQVRiM2RMRXZOSW9sWDZrbnNobzZXMUtqd0FrVWJuc29JN3BIcS1jdXd2Sg?oc=5",
+      "source": "shattered.io",
+      "pubDate": "2026-12-03T08:00:00+00:00",
+      "mineralIds": [
+        "co"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "계명대 국제학연구소, 경산 코발트광산 역사 탐방 실시 - NSP통신",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGSloxUHJSTDVvUEN5Rk9rZDlUMGt5SFZUaE1PcFFrTS1nMUNIcXlWMGwyMkhVSF9nQWxXTG5KTDVjYl8taWs4SXlFYjRvYTUtNkZ2UFJaSGUwRGNabWVJLQ?oc=5",
       "source": "NSP통신",
@@ -29636,6 +31327,19 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-06T03:15:06.635674+00:00"
+    },
+    {
+      "title": "“영유아 이물질 삼킴, ‘장(腸) 폐색·괴사’ 주의” - 데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tc0FBaHJ3em9hamU4RC1YZG1nODVJekNjZzZCT0t5eEo1WVFfd2gyRElSTUlpdzJYY1NaVzZmanM4V3l0SXA4NjVtRHZjamNnTE9iSkpIemVNeVczQ2JFeHZuQQ?oc=5",
+      "source": "데일리메디",
+      "pubDate": "2026-12-03T03:09:00+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "“영유아 이물질 삼킴 사고 ‘장(腸) 괴사’ 주의” - 데일리메디",
@@ -34322,6 +36026,19 @@
       "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
+    },
+    {
+      "title": "South Africa and Gabon Drive 80% of China’s Manganese Imports - The China-Global South Project",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFg1Nk1FV0E5WHVyakYxaDVoRndRZXU3dEJJVUdZemlQM2ItckNOdGgxUzBRN0xUeWUyeVFsNTM3djE3THhmbHFhRlBzUjVDcVlKQ0xvNUhGMXg1YUhJZXZjSW0tbUVpVUN0LVBpX212RW5MRFl5T01Ecy1VQkZqcWM1cjFnMVZFMmE4dTRtNWptQQ?oc=5",
+      "source": "The China-Global South Project",
+      "pubDate": "2026-12-02T08:00:00+00:00",
+      "mineralIds": [
+        "mn"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
     },
     {
       "title": "경북도 탄소산업 5개년 종합계획 확정 - 경북매일",
@@ -40885,6 +42602,19 @@
       "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
     },
     {
+      "title": "Phoenix Tailings, St George strike rare earths pact linking Brazil mines to US - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOXl5Q0RfSFMzdmFmS0x2cWNkenFkZXFsTnM4Y2VLX0lYdFVHTVgyUlFPMEpnSjdOSFZNR2VBWUhLbTVJbHJmTXZOaVNZdm5TdG45VFNSVmtOS2ZUZnZMQmZDcktFZXRhNnZqNEhackhyMk80dEdfM1NvaFpxSnlNNUZsb1VBTTExMlBBSnFMWlN6YmlTeHlnN0hEbVM4czl0ZmR2Z0YxNkNMRC0tdmJFMUJ0YURVbXpOX0tzclRVQmlPc1E?oc=5",
+      "source": "Reuters",
+      "pubDate": "2026-12-01T08:00:00+00:00",
+      "mineralIds": [
+        "ree"
+      ],
+      "markets": [],
+      "stages": [],
+      "classificationBasis": "제목 키워드 · 검색 광물 기준",
+      "firstSeenAt": "2026-12-13T09:40:05.514343+00:00"
+    },
+    {
       "title": "Sandur Manganese (NSE:SANDUMA) Secures Forest Clearance Extensions for Crucial Mining Leases Until 2033 - Kalkine Media",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZWxXWVczWmxxMFR0VldQRnFSbmxib3BXLWNCckx6amZCaGhJaUlGLXNTclZEcVp1TXJDT2Y0cUtfbGNmT2EwYkxpTk8wMWVybk5MS0pnYnNYMUx3TzdNdVpER2pReV9TRk5jQXZsMHNGRGxTbDdJUXF0bm5BdTlKd0VaZEFVVHV0STh0cktiNVpwYTlublFlSEpMT2JFX2prNllpOWhBQkdWVkxjSU9wUUhRWmNDal85MzVoSnJMbnlybU1rbFFxYnVwOTFUUlFkd3JQLVhRTnJQVmtuUllBbQ?oc=5",
       "source": "Kalkine Media",
@@ -44539,1720 +46269,6 @@
           "evidence": "Mining"
         }
       ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Sulphur shortage puts Indonesian nickel projects at risk - Mining.com.au",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUs3dzFlS0VYazdnRGRMeldGSnZZMTNnOVdtaDdUSWlHMEVWVzZRTVZKVW9aSUtJWjl6OVdUdU1ZQllEQ24zdTZwRlJzRWU0bDNhM1UyWHN6ZlZSZmVEQXpIa2JfTG95V2xKdDBaLXQxamhvak5oZlJXcnY4Vk5JSjkwQ0ZLUQ?oc=5",
-      "source": "Mining.com.au",
-      "pubDate": "2026-11-30T18:29:10+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "Mining"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "South America: Global demand for lithium is threatening the rights and livelihoods of Indigenous Peoples in Argentina, Bolivia, and Chile, says FIDH report - Business and Human Rights Centre",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVFlHZDdaMFU3R1ppYUZuSUlBUnp2dkpabnZzM3ZjeFJib0JpWHRkeURidFI5RnhzQk50WkIwamh1cV9DYzhsU194MEhKWkJtZGxiMFpfVVJDamV5TU1WWDA4cWRGS292cU82eWNUVTRUanhTSzVlS09qYXNaRlRlZnFNeTliRkFMR3Q5LXByb3ZPbmw2WTA0dzZfazJfUVhudnJIdE1UeGdnNFh0OWtGUU1tMkhacEJLVm1qazV3TzJucTVqbEJrUVEtUWRpWkIzR2k1MExaWDZKNU1YZUdGMzN4QnJTcng1X1pENXJPM2xrQ1l0eVZIM0VBWGJQck9uTEZqOUlZckN0aGNEMEh0a0JCRHpuTXNZallUb1lhNEdLVHViRHZEYm40SVk?oc=5",
-      "source": "Business and Human Rights Centre",
-      "pubDate": "2026-11-30T18:28:48+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWxfUmhoLWZkeGVfM2llLUhfTEFoNVBVZnUyRHQ2UGF2MjVEZnNXa2hfSU5NNXd4cFhrVHpobmF1UW1JOWtqRlNJaHRFNW1mUXBZU0RBRG9zY2plME5Va2hrMUotTXB5ZHlxWHptdmxQeDFCWmJYLTZUV0JkaHVTeC10VVNReldMODNSbHlDc2dsTjdUV2JHT2tGcEQ2eE9OcjRwVWw4Yjh2NFd6ekxUTVlCVEphNW81blNRUS0ydw?oc=5",
-      "source": "WSJ",
-      "pubDate": "2026-11-30T18:27:47+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Charging Lithium Battery Sparks Early Morning Garage Fire At Folsom Home - Folsom Times",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWN6ckd6UWhLT0hwZ3B6ZU1VbC1mdlVDSFBnWVBONG0tQjRQNUNxZTEyMkRhTzJVVnVoUTBaQW5oOGp5RWJWNWEtUWYtNmFzY04zMW9JT3hiM3FQTDZyeVpfM2NTS0xlRndLc3prVWNLQUdfNkc1anBxM0xHeS1IUTRyeDAyckdyd1J0VE5fSHFBdw?oc=5",
-      "source": "Folsom Times",
-      "pubDate": "2026-11-30T18:22:54+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "구리시, 구리광장 성탄 트리 점등… 시민과 따뜻한 연말의 시작 알려:시대일보 - 시대일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sSmN1bTJWTmlVNzZGUEdtaDlBd2hUUUh3WnJISWxYU3JoTUVyRVNmbDBMQzVJeGdTVS1OMUh2WjlDVGNXMDlzZWRSLWNCWklzTHBhcFJWekFjQ1lUeEZ1YU9rWUtHSU3SAWdBVV95cUxPbEpjdW0yVk5pVTc2RlBHbWg5QXdoVFFId1pySElsWFNyaE1FckVTZmwwTEM1SXhnU1UtTjFIdlo5Q1RjVzA5c2VkUi1jQlpJc0xwYXBSVnpBY0NZVHhGdWFPa1lLR0lN?oc=5",
-      "source": "시대일보",
-      "pubDate": "2026-11-30T18:17:20+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "European Union extends MMG-Anglo nickel deal deadline to January 27 (AAUKF:OTCMKTS) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1RhQlh1NGU4d2hpc0JSSmdOREpzS2w4UzA1QUdnbGxiRER0WlJONXhVYWVhbkRFLVJwRWVkS1hJelNzN2dnNTdOSW1td2syZFlYeVItTGJrR0J3SkREUHdlZnI1ZlpuRV95VGZRcXFmenk0d2xxTnk1SzZUQWItUEFWaHZWWXdCNUt6VW9mMk5ua21DUlhNTVhMQ0Y5eFV3OWRwX29yOVg?oc=5",
-      "source": "Seeking Alpha",
-      "pubDate": "2026-11-30T18:14:09+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-04T11:03:13.473268+00:00"
-    },
-    {
-      "title": "Three dead after separate crashes over holiday weekend, MHP says - WLBT",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYl9MMldPbk1kOUZrUXB6WngtaFc1VmFQUWIzcVBudklqeUQ5a1dPTHBTOExiN2k5RHVDYW52QjMzQUVCTDd6TUl2Y2VyRDdZN2s4cjdsSHFuM0xwRUFwMVlCd0dfOXJNMV95a3g0UjZmMU5IdS1vc1JIWmVBVmpOREVtYVZOQUZBX25rRFN6RG9ScUwyWHYwalJPSllGa1dDVy1KVw?oc=5",
-      "source": "WLBT",
-      "pubDate": "2026-11-30T18:11:52+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "MHP"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "EVG completing Stage 2 of graphite plant - NT News",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOX0dkclZJR0NEdkExdnVJbmcwMmFtZlVfWXpURW5PMElQazNXVEFlV0JNZ2NsWjQ2NTktNzl6eDRQSl9TLUNyVEE1NktpUHdzeEREWHFRZHBwSG91WGpwZGFQM0lxVkxBb0FKQzg3YmFMMmpLMkRGTXZmNUpReHpOM0NzTlowWGdNVlk1cU9NTWgtbW5JbWY2MllLa2RYQ0ptLS1FZlIwUUdwaHZfUHVORHhxd01MNEpoLTAtbUpZb2FsbzYtemttMHl0MF8wWE9RSUJlOUtoaHdEbDNvTGRCUkxSOVY5MXBOOHk3bFZGZFZWbURBcHdHTDRVMy0?oc=5",
-      "source": "NT News",
-      "pubDate": "2026-11-30T18:09:23+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-05T03:38:52.112574+00:00"
-    },
-    {
-      "title": "EVG completing Stage 2 of graphite plant - The Mercury",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNclBwWkNoNEFKTVJwWG9LQ01IQ0JCM09QU0ZwV25IWEVtQkItQS00R3B5SjB2NTVHZE9KOThhSXJBc0tBSmtnaU5UVlBwME1vTFdCYkVCN01VclpyaTJFWXNEMF8tT0YwV1V5STZtR0dNRnVfQTY2cEFURkR6NVJVTVc0Q3psVTBSMTNZaEdHQlVRVzVNTVlVX2hVaE9hN0lLZDhfSlBVS2puelNrQWlCa2lPVGhHQXdVUE1kZTZmazZSU3F1UFBBYTRsc1Y2SXdQZU5XUFNDWW5XT0lDLV9lcG1nUlg4RFVrMjVUNjdYazc1WmhCaF9VQjVkT2I3V1pKMVE?oc=5",
-      "source": "The Mercury",
-      "pubDate": "2026-11-30T18:07:17+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "Lithium-Metal Battery Separator Maintains 94% Capacity After 100 Fast Charges - Electronic Design",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbm5Rbm0yTXQzakV5MGFURklQa3dXd3hJeVdsc2l0WTQzWFRtWmNGVnBWSzZ2TzRJSWNXREZRUXZjZVhsdWg1aWp1VGhUYmk2Rmg1Ym1Ec19JUnpHTXZnTWV2V3BHbDlhT3hYeDVfTUpnNjVQTjNkZFowOFcyc0FUU0R0OFVYOGN5aTZ2Y2ZYMWY5Q0NYb2RHNkdja2k1c3haSGdWNWhKX1NaOGJTWk5taUxxc3ZqdFg0czRkZTNQZ0RwU185MmdmY0N0RGJ2dmdGVmcya2J5UjNTbmNzYjd0ZWNaU2ttb0dYRmNvVEx4N01WaGpRWEE?oc=5",
-      "source": "Electronic Design",
-      "pubDate": "2026-11-30T18:01:10+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "North Carolina’s lithium-ion battery ban starts Dec. 1. Keep these out of the trash - WRAL",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmOXZrUEM3SDNHVUx6aU8zTXE5eWtDVHZ5azVMSmdXdE4zVy1OTTRLZFBaRE1jSk13MVk5WmJRbHk5QkFKOU9OeEtqNHFZbXlGUGRqdGo5OEQwLUtyRGNydjJWSE5HeFpveHhweUhPX1lJS1VFaXB5eVFlOHhvZw?oc=5",
-      "source": "WRAL",
-      "pubDate": "2026-11-30T17:55:52+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "DR Congo cobalt export ban takes effect as Dangote refinery raises $2.05 billion - OkayAfrica",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcURGWW8wWUhPTk96dEY1eEVLV291bkZKaFJXajB1OVg2cng1X2JYTUhsazVObjVFc3AxeW45VUExQ0g2Mmpwc0ozQ3J5ZWdIcDFfVVBGTDg4dVhya1lWc2tCdWxBYTlHeTFrS2Y2M09nWjlGTGhjNDVBNjF6eHVPeE51Q291bTJ0S2tnR2RUelV0dTdmeFM0NUEtMUpHQnR5UDZ3QmtVOXMxdmdqekRKcHJvNGU1ajJvNk55ZzhXY3I5bXFQb3d1aF9zdklUZnVBbGY1bGtxaDJBLWRveXI2LTBTa2pNOUNZUXFrSmx4c3E0ZzBHU2dTRElQQWRlVlJwYjJTRFVzdHo0ZVk?oc=5",
-      "source": "OkayAfrica",
-      "pubDate": "2026-11-30T17:55:40+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "refin"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "OP-ED: The Copper Left Out Of The Mine Plan - Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95NmxieUtjaWJuMlRXcXc5NFJBU1FESE15R1BZOWFLcEJsVVlGNWxkSmcwMWQ2NVI5MnI0MFFMcFRKOHpVSGNxdG5zaFNZMzlSRDlQZWJqTEtyd3BkYUNQU1dsRkwzM0Y3ZTFnOA?oc=5",
-      "source": "Briefs Finance",
-      "pubDate": "2026-11-30T17:54:31+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "Mine"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "American Rare Earths Letter to Shareholders from the Chief Executive Officer - markets.businessinsider.com",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVHo5MzVLQmltaFlCbzZvc1dIQWdCeWVrR1drTDV5cXpzblJ2bXFja3FfcGNGNFkwNF81b2NsUk9tZlI1SXRBa1lrMkZUYl92N0J2eFpNNmZJVEYxdFVPU3ZvN1ltdHhiUVh4U0VWUEdSS01aZ1c2Y1BMSk1NX29SeFhSOXJpQnFoSUJqcVlBRGNqaEFaRlp4QzUxQVJrYk94dENaSFp6T3NPaXJsUTExRmFfUG5TaFJidHhfN05LQnBFX3hTY0lsYkoxRDJnVElJ?oc=5",
-      "source": "markets.businessinsider.com",
-      "pubDate": "2026-11-30T17:48:37+00:00",
-      "mineralIds": [
-        "ree"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "Manganese X Energy Corp Announces Battery Hill Pre-Feasibility Study Results for High-Purity Manganese Sulphate Monohydrate Production - www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZXdrREZfVVgzVWtUa1dEZnpTZkx0UUp4TEEzVXFuMFkwWFFac1dpUzZpdm1PNVNTZU1zb3RmeGlEMnQ4aXp0V05OYlpxZnhlZno4Vkd1ODJVUXlodUROb1oxSVoyRTNwaHFqWUxFNXY4Ym9OS0ZkSzhrVTZXWjh6cFBHX2s3RXhmeGd5Z2JWTk1abGNLZi1zajZzM0tpa3dQS0E5RFB6TTZ0NzJ6S0dYSHFPMkh6ek94LTFVQ3ZfVEx6OEJXSDdNSGoyRmxleVpTWFpiSDlzb3pyVFFsZ3pmSEpFZ0hkMkVr?oc=5",
-      "source": "www.marketscreener.com",
-      "pubDate": "2026-11-30T17:35:47+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Copper Heads for Worst Monthly Performance Since 2011 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFdXUEFrcmxVNUdzampxWmI0VzR0TDRMWXZES2dyajI4Q2dNb2JHOGRwMzRqaGpCTUlEdkw0ZEpPMmp6M1F2a3JCYkNIdmhPbERQQWxuSUhPRGNhNnlXNkFPa3BJdGgtNFgzMGRLSnVkR2Z0RjM2ck90TGY2Y1hWaThaTjdSZ0NFNVNkdzMzNEwwdjdqYlRpSXNDVU5DNG5oTWJuMTJRVDdiM1NTZHp2SHphdw?oc=5",
-      "source": "Bloomberg.com",
-      "pubDate": "2026-11-30T17:35:38+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Lynas Charts Earlier Path to Heavy Rare Earths as Malaysia Expansion Takes Shape - ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORkhwdFNTTktTMmVBTklLak5kdkxyTkhNU0hoWGl4akRRbHZnMGZfMk44WGxDaG9TMmY3LVAxdW8yd3BGVlFOQklGXzVlSjdoN21faDIxenZMZnpKWnVxdXFjb3dFcmhyay1seEoxTnRxNmlrZk9leVQzR2xnTEw5NnNzaDN3YWMtUWtIOEc5U21OczlRNFNwYjJiejkwaHpmNmNESWRWalJEd3R2a096U0ZLS3EwNEg1TWp4dWJvb3V1d25ra1lROFVGTW1jSjVzemRSUVEta0Zvc1B1UmZfUlAxSk1IUzg?oc=5",
-      "source": "ad-hoc-news.de",
-      "pubDate": "2026-11-30T17:33:55+00:00",
-      "mineralIds": [
-        "ree"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Three die in Mississippi crashes during Thanksgiving travel period, MHP says - Darkhorse Press",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTXptTjhsZVdMYjMwSmM0aF9jdmxiXzktNmhYYXdHOFM2b3Z5TWFuYnprUzQ1WllfckNsNTJWYklyX056b0ltWmk1ak5SNVJha2JMQlJoMDRYVjRydWgzMExpZUJfdkRrNEFpYzVxeE5aVmZ2djFiWEs4WTdaSWR2NWRRa254bXJTYWRISmhFSEpsU1ZkR3pxb1VFVm13YkpCZk95SFdCbldsZDhhN0lkd24wODQ4dTRtZ2ZRaTJTbw?oc=5",
-      "source": "Darkhorse Press",
-      "pubDate": "2026-11-30T17:32:25+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "MHP"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "MHP Thanksgiving Crash Totals: 267 Wrecks, 3 Deaths Statewide - DeSoto County News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGN2RnZmdkltMk1pVXVTNVZPWWtMVC05SmZ5cU5QQ2M3RmtfM0hqcmFYOVJ6VjRPVGVGdk9HRmR0ZDdRS19YUzFaSmk4Rk5NYXNSd2JkOVhzeFFBM2t1Y0U4MFFLZzh2cGpKa0tVdUNLQkdXc2RsWllOVjhrdl9uV0l2NmdpcG9w?oc=5",
-      "source": "DeSoto County News",
-      "pubDate": "2026-11-30T17:27:57+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "MHP"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Opinion: How copper cables became a multibillion-dollar battleground for the future of AI - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQODJ2d01tRmlKWUx6ZTdtVkZ2dGFSdkR2ckNnWFI4TmwzZkUzbVByVzBYaUU0QnFjT254dFc5U3JyeDFNWXdyYUotMHhvQ1FoQ3o2d3JPZzBSVjBGd2k1cG54Wi1SM0pTYXR4cS10MHFlc2djMXQzVGVQa1F5WHZ4aHFfWFFRWU9jUmZERThaZ0o4SUFRc3ljT0Q4QlpZVHpWcFJ4cElDeDdMZ0FNeEVwWmJWSGMwWmxwNjRES2oyQ24?oc=5",
-      "source": "MarketWatch",
-      "pubDate": "2026-11-30T17:26:00+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [
-        {
-          "label": "전력망",
-          "evidence": "cable"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "North Carolina bans lithium-ion batteries from landfills starting Dec. 1 - WWAYTV3",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXZ4Z0hhaHVRc2VuNWNjVlo1QzVpcHMtMGo2QkZVWk14ek1pR2RrdGFpSmx0Ry1uYTE2NTFXZDAtY2o3R1FVMmRTVTk5YVl6dzVmSDAxWkN4MkVUdzhpYTZKT3RRSm9hbGQ1SEJBeGZfTzBaQmF1emJHalBRZWtxSzJrdmRQWHlKa1BwaTFUNHVXbG9yWTh6ZW5sWlg?oc=5",
-      "source": "WWAYTV3",
-      "pubDate": "2026-11-30T17:17:49+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "batteries"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Manganese X Energy Announces Battery Hill Pre-Feasibility Study with US$1.03 Billion After-Tax NPV10%, 39% After-Tax IRR and 2.5-Year Payback - Junior Mining Network",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNTEozSWRBUDZMaFFVZkY2d1ZzZVpPalVQZFc2alFwVEg4ODBrR3VrNVVBQkt6M3ZvZGMxUVkzbXpyNXRvdHNocGFJMEV5RF9GRE9JcVlEN2xhU1NSRXNhWW9vRTI0YkgxOUhvRDY3ajVHR3RfcEYtN2I1bjVsak1FSzR3LThfby1jTGlIbVZmQXgwSTd5TUVSdl94cFUtMEZyU0JYY1QydC1VdW5RcG5LbHViLTU1XzAxYU1OSGo0aW8wdnJKU1hzaUJNanVIR2RvT0lxWnB6OHRoS2pEaExudU05dkstUXgzeEh5WlhEdWZ0RWRZVUhacnJhRVR5N2JLM1BxbE1BWkxpUmNJNjlXVkR0cU5FaENHWHREYXVabmt6NkNRSDBPa3JNd0Y4b3JsY1k3djk4VGJWU2Jxa2ZKRDVRQ1lmZFlJTHRCMTNXZUxnV0xGQ055U0g3TQ?oc=5",
-      "source": "Junior Mining Network",
-      "pubDate": "2026-11-30T17:15:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "Mining"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Silane-Coupled Cerium Oxide Nanoparticles Significantly Enhance Natural - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMWdvWFFkNEY0bS1JX013UmFtbjFCRGZ2M2pzRWZSLVdLR1QyZWFraUdjWmZ5YTk2bGF0MTVJVlR0ZUx6NTlJdXhYXzRIWnp0OEs5VnVsVU56UWRkcjhlWkdQYTJnUkc2WUtMTzV4RGcyZ3FkTFJLZzlpRGx1Wi11b2tNdTl0T2NoeTgtZDN6cXpBVl9NMGN3RzBsRzU2SWxZWDdfeVFZNEJ2dkk2NDFsWjNqemU4ckh6NlhHVnFyQWFIdlpTYy1mb2V0WkhGSTdPTlROeXduY2dXaDRzcTJR?oc=5",
-      "source": "Bioengineer.org",
-      "pubDate": "2026-11-30T17:14:20+00:00",
-      "mineralIds": [
-        "lree"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "소재",
-          "evidence": "Oxide"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Evion Targets Record 200-Tonne Graphite Shipments from Pune Plant - ChemAnalyst",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQenFWSFA1Q24yaG1SQ2dhRXJ3RlRJRktoRV9VazYxNU9jTURFUU5wUUx3S1J1YUp5SGVrSWRhRWZsSVN5YkZWc1VWZl9LVjdiMVpncDVIT2hIaEJyS3djWmpZYnB1dkZDZ2szQUxoMHNMNEk3d01BWUY1czNDM3F2REI2WUY1amtoVE9mbDVTZU1jaWwzTW5hMnRfcGcyeDlNOEVCcmJ6X1ExR2VHZ2JUZnhuZw?oc=5",
-      "source": "ChemAnalyst",
-      "pubDate": "2026-11-30T17:08:41+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Copper Is Headed for Its Worst Month Since 2022, and Freeport-McMoRan Stock Is Getting Crushed - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWUtqZEFGSWhoUnV4eXh1WDYzQnhpbTU2QmhLNWRoa1I3eUltLUZvQ3FlU2E1aFJDYnZDRWdkVnpwcmtqMjNJalJVY0ttMXhWUWJDRUYyeGpqX3BvdVVrQ2VFQnIxOXlOXzNDcWxvR0lYMk81UjVYb3o5d2l4YWtXd1UtZVVzejhoMFZQYzI5Q1kzdU80VEtGRlNNSVhvQ294MVRWaUpyc1Y0SHBGRmFQSWxNaXhVMnNNaUcweFRjdk5qamh0bHJ2c25RUjlabVVudjVn?oc=5",
-      "source": "24/7 Wall St.",
-      "pubDate": "2026-11-30T17:07:00+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-07T03:30:18.919208+00:00"
-    },
-    {
-      "title": "MHP: 3 dead in Thanksgiving holiday period - WTVA",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lS1YzR3Rsa1ZsNnJYSmw2My1DSm9qbUVpVTJNU2swY1N2cVBTXzJGR0VsOFhSQ00xNmU3MlVtTV9WaldJbnBrODhBc3dCRjhVS1ZMd3k3cXU5V3hZS1ZNTTZWX0NvbVAycW43YUtHdTZ5bHRRaFpTVFFHc9IBjwFBVV95cUxOZ1JZbmpibzIxU3E5LXEtYmRmWG5YakxDY3VRd2pIYnh2azdUdnhBWnoxTTlCNnBCS1gtMGs5cWcyMkNrdlB4Q1d0bHRQR3ZJclpETFpXQnVPWmpneEdMV1FXenJDVlljOW8xU2pUeTJKc2k0YXphTGJndUtCb1hBMllVS2h0WXFLdHF6aUNmYw?oc=5",
-      "source": "WTVA",
-      "pubDate": "2026-11-30T16:51:00+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "MHP"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Greenland Mines (NASDAQ: GRML) President to Join Nordic Critical Minerals Panel in Nuuk - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR0k1UkZFR081Y3VpaWh6ZGhseG5sS1dUY1I5T2dMdTVZX3pHZmxmVDQ1bGk0SVVMa0pjMHQ0M093Mk9zdjJkdkV2UTVQdkFzdG1IUW9DSVZzZFMxT2Flelp1SldaRkVTcFZZR000QXlKcXQtMnNPQjJmVnd4RmVOOU56dVA3cER2bUdrTFE3QzNlUHg0X2d6eEh6cUZCT1lzVHpiM3pqOEhkMHRBOHhURl85WWwtZ3hDUFJsMlRUSHF3bTlDV0twQUluOUpSMWZFSzZKUk9MNndkeHFHa2hB?oc=5",
-      "source": "TradingView",
-      "pubDate": "2026-11-30T16:50:59+00:00",
-      "mineralIds": [
-        "ree"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "American Rare Earths Letter to Shareholders from the Chief Executive Officer - The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbmEtWnpHVmVjV3c0VjlTRnhhMkVORDh0VVpNSXA5TmFNN1JxWlM1clBPN3pCai13OFNXYWRqbldGb1J0a1hOS2tSOVFxVEpLcjV3NWxTQ1ptbk5nUHBMbWZRSG9oUDFuQzNzVkIzajQ4RE1YOTRvQ3dlQnBUdVJvc0M2LXJrcXBxY0x3b041NWF0Rk5tVkNWd1Y2UVJCbmE1dEltSTc1S1RPR2ROZEVSazY2VjJQVjZUNXNPNTVWTmVtU2NxemZNbEFvejljV0NUeVNSMUFwb09oclkySEdPRmdEQUXSAeoBQVVfeXFMT1c4QTZZdWswdXVNOER2d0gzY2VBSldvaEhiamNwWUVQMFlQallyRzM2blN1TlNNdlVsamtyc2s4VHppOU11VTVaQS1UMl9LQVA2THYwUzhEalJSa0RtSUNyT3NHZ0ZJSllzSm10NEoyN0NyWWh1d2F5Wi1fbEc2WGFaUVU1OGZPMmpiZXhCS0R4eWxUYkhmQUgzMDVCU050SGxXaG1ZbUJCSDVTMmxENG1IMmRKZGQ1QzIxV05PQ0Q5bjBJWk0tcXcxVW92b1I0MElrSFprVG5uVHlKdGt0Uk5PMlpMQUV0eUZB?oc=5",
-      "source": "The Manila Times",
-      "pubDate": "2026-11-30T16:50:29+00:00",
-      "mineralIds": [
-        "ree"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Atlas Critical Minerals expands Malacacheta graphite resource to 41.2 Mt - Mugglehead Investment Magazine",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObktqSG8tSjZ6dWZELVdFeHVwRlM2di1yT2pIQkV5UkhQTXRrdk5aWHpsUDBGRmNVemhhQ05UUk1JQ1RJNXdCc0R1VUNrV1pxREFkSHdrZ2NMbjVZOUp2TDdvVnhJNm1KUURzY1pXaEZ2MHdJZzVMZEV4alR6dFFpR3drZm85SVh5YUpNYQ?oc=5",
-      "source": "Mugglehead Investment Magazine",
-      "pubDate": "2026-11-30T16:48:31+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "텅스텐-코발트 카바이드 분말 시장 2035년 전망: 적층 제조 수요가 성장 견인 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSnB0S0JuSjFXcDl5Y0p3RkwwZ2p2bDJqbkc2bHR6aDJFcDEtcmdiQzU2QkVqd1NJRGcwa1hSRGd4dy1RX1ZEYUpCZmdYY2JSdVRZRU1YSUQwdUktSXdVVzlrWmotTlFlemVCSWdIOVh2eFpIMVNTNjM3TEpIamJtY0NoNkp4SUFLazJxOXE0cE5hSHEtRkpvWW5lWXg3R1kzR2JveG83VjRrVGZYQTJibmVuNGNfU18xQW1IS2dHTUtfNDM3UWdLajBtLTE?oc=5",
-      "source": "IndexBox",
-      "pubDate": "2026-11-30T16:41:04+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Lithium Disilicate Endocrowns Maintain Clinically Acceptable Adaptation Across Varying Fabrication Procedures - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGRkQ1h0QUZBdXJBaGt1bDZIeTRfOVJZZWlLaGpwOVhkaVliRmZ6alktSmM4MUFybTQ3N1RQb2xtdnpUQU5vU1VkZXBCZjhVU0dZbmFTRnQ0R0ZNWUROMmVKb2lhTWRNeTEwUnI0LS02am5DX0J3Q2k4NGVPR1h2NUxVNlRKdkRVTDlPU1dnT3NwcmtYVC1Xem5jOHdJZlVTYTltYkE3WmRacFc2ZUhLcXlwcWo2WEwyb1FJMk1jcmZHaERXSGJNZHpyckx3djQ?oc=5",
-      "source": "Bioengineer.org",
-      "pubDate": "2026-11-30T16:39:19+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "니켈-코발트 초합금 바 시장 2035년 전망: 항공우주 수요가 연평균 5~7% 성장 견인 - 뉴스 및 통계 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVmpobUJWOUNJdnVhNFhwVW5abnFjRTZGU1ByYjZzWUJCWlY0M3FqY0dvd1ZOUllQdndiRF9vWHk4WXBqTW1BWGJlVzNnN1BCMGlyUjJjRGNfbGI4SzIwQ2xBTnBiaFJlcEdtM2hWdVpObEF3b2lqY1RBS1ZmTV9KekdXZ1RrTlA5RTFmN1pYNjVZRG1ZY1lCdUo4WFJkUTlHaFRaTVBnY3ZXS2xTcV9QRHE3Y1dsSFlveGl5ZDVVZnl2Uk1OTlE?oc=5",
-      "source": "IndexBox",
-      "pubDate": "2026-11-30T16:36:05+00:00",
-      "mineralIds": [
-        "co",
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Global Battery Materials tests a 22-tonne battery-electric haul truck at Canadian graphite mine - Charged EVs",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNelR6TzJHel81MWowYndSRENRNHdzRmhWQU1ibnBZOHdFSXpRazRZS1RRUnBqMnU2c2tUM1ZSZEJ5QTlWQXZSZnZGVFpESFc3UldhUF9sa05DNkpjNGJ2dTRKTTdFVWZpQnpxQnJLTXU3Rk5iN0FMYk9BMEs2clFZZkV4RUZlVDN1dnAtWnJWaVlxRnBhcE5jUUNRNl9RWERNM3RpdC03T0ItRnY3NUhYclh1RmtpVnZqNFpTN0I1QTlmMG1oVldZ?oc=5",
-      "source": "Charged EVs",
-      "pubDate": "2026-11-30T16:24:13+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "mine"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "EU Delays Decision on MMG's Deal for Anglo American's Brazilian Nickel Business to January 2027 - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbjRGRE11ZUtVRmJsdHF6andyUU4zUU9Mdjc1QVZ0dzkyYTNTVTBvRXhWNzJxeEJldWUyODhXVUpTeDY2VkNZdzgzTXl6Q29YUF9UN2ZPczBoVEhtVl9qRlZtcURHSlR5OXJNYWp1MldWeUlydV9CRXpza0RjanFCbkswb0JGUWxWRklBRllSd1VfYnl2TlY5aGNycUdGRXlKNlBBeVl1Z3Iwdk90VF81ejZocEdlM2NMVExvTTR5LTRZUVNXOEZHYlE5M3BsQjNlTlNZcVhsYXo1d0ZrMk1qbFFn?oc=5",
-      "source": "marketscreener.com",
-      "pubDate": "2026-11-30T16:24:12+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "Nickel clusters improve ammonium-ion charge storage - EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nMEZGUWptaHJlTVNCYlBrTHFQUVRfVTdGSEpOQ24yRS1fa3NxNDJaRWhzTDFzLWduNjRMYVJqUjlab2ppaFo1RllwelBjSjNSN29lZnQtTHBEVWdG?oc=5",
-      "source": "EurekAlert!",
-      "pubDate": "2026-11-30T16:22:13+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "A Manganese‑Chlorella Hydrogel for an Integrated “Remove–Remodel–Repair” Strategy in Pancreatic Cancer Therapy - EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GXzUzVlhCTmV2RUh1RWE3VnNkajZoeWJSRXduNE51bU8tVGp2ZWxlVmRxelFhV3EtTDZ2VFJaWGRzTnR4aVRtaVp2STlNYmZ4Z2FWNFhuUkI?oc=5",
-      "source": "EurekAlert!",
-      "pubDate": "2026-11-30T16:22:11+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "North Carolina law bans lithium-ion batteries from household trash - The Tryon Daily Bulletin",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjZrZEhpTm5pSldqdWUxS2F5TG9BS0tKeG5SMnFRQkhHRVk1N3MyV0c0RXpjZ3A0X0dBeHpQdHJFb3g4TTlpcTI2X0M5WGJrWVlqc1ozTGNRX0NFVnhSTmpEaDRYMFBGTThPU2hNU285MW9TMnNaYmpYei1iU2w2X1ZmNXdhUXlMSG9RbjFBNFZidm8xcTdrbE1aUUR3b3lwWGpiRnNLLVNnNjFCWGc?oc=5",
-      "source": "The Tryon Daily Bulletin",
-      "pubDate": "2026-11-30T16:14:35+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "batteries"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "TLGRF: Talga Graphite Anodes Deliver Ultra-Long Life Lithium Ion Batteries. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVE56Zlh3WmZJeTZmTkFyeTl1UHRJYzUxMkhnSWJSV3c4ZG91cEdhV05Vb3AxQnNmZDcyUHcwSFg4OWItd21wMmlXU3djb1l0Q0t0bFZ5R19YX0xLcWZ6TEpVUm15TzZqaDdyWkFZVjFQU1JVTG82QkZyVWw3Z3hpbnJ5RkZCOVMzSzhlN1JFQTdvSGJBTWFRSTJ3Zkk?oc=5",
-      "source": "Yahoo Finance",
-      "pubDate": "2026-11-30T16:05:00+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Anode"
-        }
-      ],
-      "stages": [
-        {
-          "label": "소재",
-          "evidence": "Anode"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "Would You Have Paid $16,500 For A Lightly Used 2009 Chevy Cobalt SS Coupe? - GM Authority",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa25oamlIVTNPbllxZV9ES0ZjRnZMVjFLbnlQdG9Ta0FFeXQ4eUNDRlliMGhPWUVHOHNlS21qLTVmTDRtRFVnY0puekV5dU4tLW5lT0FabGFTU2NJT2tIZjB2ektDR2FGTWtjNk1qcWlRbWVXZlpwcjRJYUxBNjF4a1czMk9YcXBQTDRGdDF0N3NoMjZYZ0NGVTNobksyc0pjVXpqTk9jWkoxbWNaVGc?oc=5",
-      "source": "GM Authority",
-      "pubDate": "2026-11-30T16:01:50+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "ACUA warns about rechargeable lithium-ion battery disposal - Shore Local Newsmagazine",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTmkxbTltZWpKbkN5SDMyWDlHal9tYmFJbVcxcWxPSWFtamdGd3pDSkZNSUxFUHNpZ3pBNV9oNHFrZzRsTEJsMC1pTkpqRU4zU1lhY2xaQmNNODRLem96eHBzcXJZczFFMC1PRjkzb2hiZzEzRXljOVNGTUljbjFOYWN5N25LUQ?oc=5",
-      "source": "Shore Local Newsmagazine",
-      "pubDate": "2026-11-30T15:55:56+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "battery"
-        }
-      ],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "ore"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Manganese X doubles Battery Hill valuation - The Northern Miner",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMDZwU1FQWE9iNXlzQTJuN3JyRWs2ZjVuUXQzOW9jWHBJQVo3eHdvYWxza2NOQmR6a1M5bUFwTzN0M0FuYW1oRmhDdDJoaXFlUW5mQktCV19tZ2pNbVZndm1LSTVwZ3ZELWNsMjMtNFpYVmNPUlRwX1R2bUZfeXA4VjdfNkNWNUIxTzdoSG9kZzkzSjQ?oc=5",
-      "source": "The Northern Miner",
-      "pubDate": "2026-11-30T15:52:08+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Albemarle to Face Earnings Pressure from Lower Lithium Prices in 2026 and 2027, BofA Says - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa3JuM0QtTHV2T1JUMkprR0stZkVJSVNnREF0WUZ3QjBUeVdkQzJVWUVxc1pqOTI0UWhvV1VyOHZ0ODdSbWF3UUVLS3pWLTctWXQzalhzaFVZRW9EMmZRV2p3cDZXbnJLNWVEa1hyVWlRd2MyRzJQNWVlMXBrT1dZQ1puajBndzFBS1dPV3k0YXNxUzdaWTM2eUpaeGRjYVVKQ04yYUxCQWs2MDBQVE0teTFqY2Fyb3hZTkZVdnQ3c3JNMnFHaDFycTQ5OE02Rk11NnlnUGhKN0I?oc=5",
-      "source": "marketscreener.com",
-      "pubDate": "2026-11-30T15:46:17+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Atlas Critical Minerals Files 6-K With Revised Malacacheta Graphite Technical Report - Minichart",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVzF4dzMyY0N1UWhWSDVRMWdYLWhxZldSbGczTTgzUGhwWlF4OUk4S2RDZG5VdUdDOU1OenA3eU45WFF4bDBNaTFlTWlfbjRnNlA5Ulg3WjZQUE8xclBQVlVEMkVMSmpLOTlNUGdfa01SOGM2QXRxa0ZfTF9OYlpodks2UXZDZ25lb1B1S0xRNHk5Z28yZzdCdDYtcHJQb2xSVGkycEhSSjRGU1Nralo2dHVEYW9oSWZ0dlpvNkZObHJZUFpZYVdvdHpsNkZMNXdySWdfN3htTklYZExQczA5eEotS1VGTjdNeUczMzU4UllYZUtWOWl2SFBn?oc=5",
-      "source": "Minichart",
-      "pubDate": "2026-11-30T15:44:00+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "California PUC sues FCC over AT&T copper shutdown - Light Reading",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTEZQZ0J3YmMxLS1hcktpU2YwRElBZjhLUzg5Qng0NGxCQ3Q3T0sxUVF4TlZPNnZvWXZCX01HRmhDVkxROWhyUUFXYVdCOXVXUGsyWkdfR3otNUZTQWt1YlFLWVc1TWlveEdEQTVkSXB5RmVMdldKRzBSRS1sY2xpeUFKSlVsWHNTSUdZbS1JSHMtVWhDMnVYWWNUMlZzMjA?oc=5",
-      "source": "Light Reading",
-      "pubDate": "2026-11-30T15:26:46+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "구리시, 구리광장 성탄 트리 점등… 시민과 따뜻한 연말의 시작 알려 - 동방일보",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQbUZ0NjFKbU93T3V6bGdaTF9iVkwyS3p5eGNFREotQm01WUhJU08ybjZLMXhvaWNHMl92ZDFvdlVsZGY0dmZRTDA2VE9UcjhybWlMX2E1U2tkSGxMYmNMTm5uUHJZMW1zMDdseWtmNldSTkU?oc=5",
-      "source": "동방일보",
-      "pubDate": "2026-11-30T15:14:33+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-06T03:15:06.635674+00:00"
-    },
-    {
-      "title": "Serbian environmentalists file criminal complaint about Rio Tinto’s lithium project Jadar - Balkan Green Energy News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTXQ1WDBXYTFneUF6VUpob0pZZVZYZWtKbEN0OFh4RUVTZUE2ZU50YjQ2WE1VTkV2YUdCdEtTZWdHc2NLYU4tZlZLVUxtVkFna3BFakNya08tYTlKcm83V2FPMHBfRFI0UU5ZaUJzbWRoN09wMlhrcXNkcVg0MURROXROMU84c3ZlTFJLWTNXYUpBNkZZRHBPYXIxTDhjOV9icVMtYmRNU0pwdGE3X1cweXBjdl9iM0RGNF9VNWRSVlQ?oc=5",
-      "source": "Balkan Green Energy News",
-      "pubDate": "2026-11-30T15:11:24+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "MHP: 3 killed in Mississippi Thanksgiving travel crashes - WAPT",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlhaOXczT2ZPeURsSi1xejNvUEdDazRyUnNRNlZYb2VuUEM1dkdvYXZVcnBjV2EwY2dDZmxvVVl6NlZJRkRPMW5IYkVzdWYwTE9HQ3l4cE5waGZUQV9NdDR2eWh0U3Y5WHBkU0l6TWVGVXByY2J3azdRd2VRaTBmU0JaQXFtZWIw?oc=5",
-      "source": "WAPT",
-      "pubDate": "2026-11-30T15:09:26+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "MHP"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "MHP reports 267 crashes, 3 deaths over Thanksgiving holiday - WLOX",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUZ6WU9KVVA5amRpLTNDRHFZX2tKQnNocWs0TGgtczhvWGI1T2pLS0VxZkkzNlIyVDU3RERWcUhxMlNDcE1SSDVTODRrV3YxaG9RM0s4TEdOTmZzdzlRWWJXZGNXZWNNUTk3TnphTkpleTZLdmdfRG9wUW9FQ2g4S1FrU1JHU015TTJHb1F4R3RCSG5qdmfSAaoBQVVfeXFMTmdheUZVb2VDMlFaWl9IaGlOX1ZYVUlOME9VeFY0cVk4alJOcHpaN1hObjA0VnZmX1FSQXVRNUJRektScHE3UERiWm1zbmNfWUl4TlZOc2hUMGhFMFpYYVZ4eVpqTFhqVWYyVllBUTUtT2N5UDBWVkl3OWNBS285bmhacnp4WEZ5WlJfM0RzMjJ3QUFBbUZqb2FYdm1aWVVlVmkxR29lQ2FGaEE?oc=5",
-      "source": "WLOX",
-      "pubDate": "2026-11-30T15:08:00+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "MHP"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Three dead after separate crashes over holiday weekend, MHP says - WLBT",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnhUazRWQ0htSW5lMW1iaXNTWjBCUl9nQ09jOV9heVZFcG1JQTlXMU9lQXAxWk92MmJsc3ZBeFJZY2tqRWFHRVlhWnVsY21GUXVLNzZSOWRqODdpSmpfWFBzNFgxSmFuVDJmNko4bHpWempKZlQzVnNTcXRpaWNuanozYXhsRE5vaTR3a3Z0ZHVma01vd0ZTYktOblbSAbABQVVfeXFMTkpqRmsyZXNiOHBHcU03X25reERxQmFfTzdqV3BrYlBQMkpGLXRkQjd0aGNOR0ZHR2lydENVQWlaUTNGN3hHWHVMbjBwcEZpM0F2MkkxaFJOLXc1UVZSSUVGLWQyaGZtMkpHVzd4VVo5Yk12enR0c3NaSTZfMDRYbUNPNV9oYzBHN2xlUlJmSVp3YWJxOXdvbE9fQXUxZEZNZThWYUVHT0hnOU0xUTVDbW4?oc=5",
-      "source": "WLBT",
-      "pubDate": "2026-11-30T15:01:00+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "MHP"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Why did Congo stop exporting cobalt? To push up prices, with no end date set - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVRId1k4X2UzQXFHTlp1SjlXOXJGeVQ1YjVWUEF3OG1lNlFOQ1B6WjZPQ1A1Q1VKT0w1WGthaUxZcGFnTEFfUTRXcEZPY2hKcW1Ebl9qb1JweVItbEFvV1BjZi1penBPTDZzNm5fbmxlNzlGcms0THdubGQxY2QyX1VSV0oxQ1lZZ196cnNZVFpoaWZzYW9xcXRaQmh2eFFqMXFTSjRFNThOQQ?oc=5",
-      "source": "Nacionale",
-      "pubDate": "2026-11-30T14:49:45+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "전기차·스마트폰 배터리 가격 오르나?…세계 최대 코발트 생산국 수출 중단 - 라디오코리아",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lWDVDZEN0R0FPQ0dvVk43ZmhVUkp1TDR3QnBkV2lmNUJhbmF3WFlydTRERDNuNmFuN18yYkw5VjJNclJRbTVMWnFjTFVOY1FDZF9XaE5LMERlZzhrZUhCUGwycGY?oc=5",
-      "source": "라디오코리아",
-      "pubDate": "2026-11-30T14:28:33+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "배터리"
-        },
-        {
-          "label": "EV·모터",
-          "evidence": "전기차"
-        }
-      ],
-      "stages": [
-        {
-          "label": "최종 수요",
-          "evidence": "전기차"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "S&P/TSX Venture Composite Small Cap Growth Stock Manganese X Energy (TSXV:MN) Trends Today as Battery Hill pre-feasibility study showing a US$1.03 billion after-tax NPV - kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxORmh4MGZJelhLeUZySm14ZTI2ZUxCNTRDRXBEVHN2eWdsTk5TLVlSaWJBTW9PclBXVzlXYkN2c0RXSTlfZ3ZTaUxrQmVlSnVSeXlhX3dCWHBjSVhHX2ZTZXV0Mlk5cnFKZ2hSVTQzTFgyM2tBODNnS2l0T2JYRWZYdDE4cnVWa1lMV252UlU1NnJVbWVxVGw2QTJ5OW96SjFXaTV3dnkyTHNPcVVBU1d0NEk3ZUxvRHpOY2ZDVWRMeWIwWGpNV0VqMGJZai1nOVB5VUNIOVMxLS1yTkhNUEUycnJXNFQ5RnotdUVYWjJFMl8zZkhJNEEzQjFwMXQyT1BLWjg2VTNodXlaQmgyUmtBNXF4X0hoendtWU5iMQ?oc=5",
-      "source": "kalkine.ca",
-      "pubDate": "2026-11-30T14:25:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "East London Multi-Purpose Terminal loads first South32 manganese vessel - Cape Business News",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaFh4LXg2Z2QxZTdEYnVCSEZxdHZiR2kxZmtvMGF6amxtdFJrSmhTWGViX3hsN3FvaGxFbmw2Z0hkNDNBVGNVTDRCQTFKMnJFMWJvNXByT01USzYtU0xjR2RpelU2S3RpcHZxUDBPTTlXV1I3Ukt0MzBDT29tTVFNUGhIc0ZFYkRaaWtNaWVCcFVJUm5HTlhTeE5MYXZNRGExSUtmSGFhXzA3QXR2bTNPa1UxV2NsenVNdVhnVUlrVFpIMURieFJqdXhQeVZHYVQt?oc=5",
-      "source": "Cape Business News",
-      "pubDate": "2026-11-30T14:22:51+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "Gunnison Copper teams up with Guardian Metal to explore copper-tungsten materials for defense 3D printing - Proactive financial news",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUVZIVzktSmc0M214dktWWFFJWEpWUFo4ZnFyUm5USE1pU1ZmQU9XblhtZGpzNXhpSWJJU1U4bHR3eVk0NDhiTzUtakdfdmpIb0xzcTF1czZpTWlRN1hnS21CbUxaVmVwWnFNT1d4M3VLS0ZGUTF6TWtPaDJqU0hCYnhzWU5rUGFGdEJBOHhWSXdhTlRsSE9HUS1OTkVuWnR2aG9tYlBxb055d2kwX1FEeHE2VkdqQXMtcnN6VlFqeHAzOE9Sem1RTEI3UWc3ZnNVSlJncVZwMGlZNDhobWRoY3FlOTFFZ1ExSGgyWExOUVlCZFJNczdCOXVQaDhRb0JtX1pBOE5FUQ?oc=5",
-      "source": "Proactive financial news",
-      "pubDate": "2026-11-30T14:10:00+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "ore"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Cobalt Prices Stay Elevated as Battery Supply Chains Focus on Security and Refining - kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0dxaFdZMHRINl9aa3ZfSlMyaGU1V3RTajROWko2bGxJbzd5NkFwZ29obWxBdGZPUVZ1RkdfQU0zMkxqX3NycnhzUVRHMF9QbmdROVlnXzBRNXlBNFRTZ1A2OVNzNDNHekRlNDF5ejNiR1RuWVZEOW5RSXI3SUZLSkVZSi1pSVRRcm1laTg0Q2RXZWZZM3VhM0pkT2gxQUdHTDJFREhaMWFLaVZBdzhYVGg1UUJQa2dJNl9Jbg?oc=5",
-      "source": "kalkine.ca",
-      "pubDate": "2026-11-30T14:10:00+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [
-        {
-          "label": "제련·정제",
-          "evidence": "Refin"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "Gunnison Copper teams up with Guardian Metal to explore copper-tungsten materials for defense 3D printing - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3R0Wldic1Rab25aVzVja3NodDNMWC16ZmtONVFiT0JzX055ZnUzdjRycGFHWWZvSmhwNnBZLW15VVJJdlZZUUhkR0pCbHJwbDZfaTF2SWFnQm9rZTJQMkNfLVJDTEd4ZHIwT1dPaE9xLUZZSS00UHFKVklLUGxBblh5X0NWTVMzaXc?oc=5",
-      "source": "Yahoo Finance",
-      "pubDate": "2026-11-30T14:10:00+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "ore"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-05T03:38:52.112574+00:00"
-    },
-    {
-      "title": "Battery Hill manganese project shows US$1.03B N... - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYnNBeERWUjBiSlFjQkQyaHZ0bDEwd1F4OUduUHktYnJadmVRbmh2d2dkLTRTYTZMbEhsS195MDR4OUVOZVBqVkxHUjNYSFMwZTlpeG95eTlLd1Q1YUI2LVNiZldDVjdYTGcxZWRJaUJGSTFVUldqM0JwRldtLTlxRHR6OURHeXFRTndheXhmSWRqN0VqaFZ1dEJkMml1Qmc?oc=5",
-      "source": "Pluang",
-      "pubDate": "2026-11-30T14:07:25+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "Cobalt Institute of Math & Science Academy vs Riverside Prep Boys Basketball - Dec 1, 2026 - Sports Illustrated",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV1h0NnczREtxZDVmN1Qwa0cyT2pVTWxoN1cxTDllcGFaVC1lcEdnWi1ZTkducS1zUnFXRjNWM1VvQ0VsS3g5OGFzdkZ3Uk1pVWs2TnhicEtrektwRzBidWJYRURCd3JvUTFVQWh0dUdMcjlzdTdIRjlPY2JyZkZJZnlyTVc2YU5jOHpWQ3dndkQ0RVlEZDhGVkp5elRxakt3bG9HWFBydTlOTlFVVUtYSUpEUXRsWEVIZV9KNm1BeFZkOEY0OXVyb1Bhaw?oc=5",
-      "source": "Sports Illustrated",
-      "pubDate": "2026-11-30T13:59:56+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-05T03:38:52.112574+00:00"
-    },
-    {
-      "title": "Eric Sprott Announces Changes to His Holdings in Euro Manganese Inc. - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU09GR0hxZTJvbHNuYi1wQ0tDWXRiaVk0cnBON3d0Nlp0MUlRYzNQVUR3TFFoWGN3N3lmd2R1ZU9MNWg0QmRtcHRqYzFkMW80dzNCN0lrMklkem1iSnNEcHduazBJWDV4UzZTeGNNY1pBOXZUaVVjejFRZlFxZUJVTVppUzJIV3RiWUFoYTBORWJmQUhyczZqUGtJbXZYQm91cHZicFg2MlRpeW1NanVqNnRiZ3NBV196R3NzTERuMTdpejE3Nk1VZjBHdGJLZkxqbWl3NTJBb2tYYUd1TE0xWDdB?oc=5",
-      "source": "The Globe and Mail",
-      "pubDate": "2026-11-30T13:57:28+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-08T07:43:30.208724+00:00"
-    },
-    {
-      "title": "유럽의 첨단소재 의제: 중국·미국과의 격차 좁히기 - 뉴스 및 통계 - IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWF1S2xlS0c2S2luUDlZc05zNkNyZmowNG8teG1xajF4NFFTU3pEc18zbVNuOEVhUnZuUlZINEFZWUFtdXM2RXI5U1JLX3dvdWpzbUlCMHhDc0pjNjBrS2JqYkV6bDNORnF3cGNPaGFvQzVPdXRFNThVUTBQS2QzdU9LbGd4MTUwNm9LVzk4Tmg5U0QwUXN1R0daTmM1cUw1M3dfbnFvOU5IdmV5?oc=5",
-      "source": "IndexBox",
-      "pubDate": "2026-11-30T13:50:22+00:00",
-      "mineralIds": [
-        "ree"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "India: MOIL lifts manganese ore production by 2% in H1FY'27, targets 35% growth in FY'27 output - BigMint",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUldCYmdidVcyYlVSNFZjR0VfNjhzQ284N2RsVXRtNzJoSFMwcWlwY1VlcVEwdnBPd2N0LUhySUNZTVdaZHZWU2JIT0MzZ3BESW43N2dUNEVVUzdxUmcxaHdpOG04U3h0a0hLNk9TV3plcjFMa1FCUENsSHlHODJmME9jN0pyRTJTLTBsTXRrcVR5RFJhd1hhX0Uzd1lwUE95RWJLWlhNc2s5YWp6Sm9iS05ZbEhGcWxUNG4ySlYyMGx0TFNiUTNNblcwUjRBQnp4?oc=5",
-      "source": "BigMint",
-      "pubDate": "2026-11-30T13:40:14+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "ore"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "Battery Stocks Look Better Than They Are: Tesla Strength Masks a Divided Lithium Market - ChartMill",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY0xBZ1EwQkh4clAzRVJsSnZxcXNqX2lKNk1GX2ZtM1REbTVvSHh5ZlROLUxYZUQ3cXF2OVJBVk96SUpiVE5WaFBZTVI0dVc5LS0wYzY1LU0yMmF6ZjltRGZJTFFqaHhCSHNhZkZzb3BFTEQ5U1NUdEx5MHhsRnI1cUpERlVYVUJPLTBsSGw5bjdkRy1pSG5Sa0o0d290UUtxMlBIZ0tTaW1LMWpzLWprQW90NUNZbVVHcUM0OU9lV243U3p0TGJGSjRUWEE2aUR5T0ow?oc=5",
-      "source": "ChartMill",
-      "pubDate": "2026-11-30T13:36:38+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Selling crude lithium chloride under consideration by US lithium developers: Texas Lithium Market Briefing - Fastmarkets",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeTVxMnY5Um1aT2Zhc1JVeWUzcGw2cFMwcW9kZXNZeHdmY2x0TnZmVXdXOHNEU0VZOURxS1FEZjlsdlRnRkFmNENyVHFDXzZhRWtTSHJJMjhGNXRELVhtclp3bi03NzZScUhsb0w4QWFxUjdzdi1LZGNSY0dUYW5ZLS1rMXpTVVFMYjMwSGZweXI5UVl0YlA4aE9pVWM5SzlxTWQ2cEFXLVRkZmdTMnpteE9rMFdSal9rUEJzUkVhRU1IYnhiYnRhQ29JeEY3QlRJaS1BWmd5dV9xX1k?oc=5",
-      "source": "Fastmarkets",
-      "pubDate": "2026-11-30T13:35:45+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Manganese X Energy study estimates US$367M build cost and US$1.03B NPV for Battery Hill - Mugglehead Investment Magazine",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGZDanNLekIwakZQS1JVWnZodVN1Slh5d2JZUlgxNkdRY05QUm9UQndfN3ZLTU1DN2RJaWI5Qm5yOXU2TVZnVXF3bHpyYW94ejU0SlhwNjhsY2hUdk85Q2djRjBwbjNjanpZa2xQMDVERUZxMUJLc042ZFVPT1FtaVJNTQ?oc=5",
-      "source": "Mugglehead Investment Magazine",
-      "pubDate": "2026-11-30T13:31:11+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Euro Manganese Inc. (EMN) Sprott's Partially Diluted Stake Falls 9.2% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdW9FUGNseTM3eENlX016czdvUXdRTkFPaUJJYWhKZm01TlFqQUJhRWNsRjRLZXYwUjEwc1BUVUdyazBvQm1HeFlfNDJ3cEoyUUpBcFRxRlFYMjZ1OXpOdGdIUmxwZ3o3dGtfd2Y0a2lENXR1alRBVVlUb0o4S1VISlJqSl9nYU9sWFpCbk9Qa0NUZ3lFOHlwa1pfWFVfa09WWjNvVE1JRVdPWjcxVWtLWkxkSkl4U003cVhiZkZKSXpxLVMzYUE?oc=5",
-      "source": "TradingView",
-      "pubDate": "2026-11-30T13:30:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Euro Manganese Inc. (EMN) Sprott's Warrants Expire, Leaving Him With 11.7% Stake - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUXFuazF4TUh4Zm00UWlqVXlDU1F1bjI2aXlaNUdVdWZYYkRSQmJDZEJoNTc1Njl1a0NsTVdaYWd1Ry1pNENtdWN5MEN0RWd6NTF4dHR0Y0ZCT3ZnV0lYZ3NKVWhpQUoxU3RiRUQxZHl1SHo4WW4wODM2M2hLaHRyRGlFaUY4MDh5U1Y2UVFVS1NQZWV0QU1iSUk1dU01N1BRZlc1emVXOEdlWFhUaGVodUI4RElqQnpYZnI2V3M0UHpvNFZsQllySzRFYUhscUpTZm0w?oc=5",
-      "source": "TradingView",
-      "pubDate": "2026-11-30T13:30:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-04T11:03:13.473268+00:00"
-    },
-    {
-      "title": "Eric Sprott Announces Changes to His Holdings in Euro Manganese Inc. - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdE5Vd0lwMmhNa0JvaThzVWZMcE1JZnEtb3ktVVN0ZDhWSHU1VkF0MW5fZ2p2b0lJLUlib1UyUWlzelhUQTJOMkZUVi10Nll5dGstZUdEdHZfb21kbHZqRXM0MExpUm9RWm1PVWpjSER2NmhFcXdONnZ5TC1JNDdZeVpTZTdCclJnbVhBZkZKaFhlWExVN0c4LWZtMzZXUE55clBLbG5KUy1fREZaM3prR1VRTlE0OHRSeUowd0ZYNXNnWHlSeGg1ck9B?oc=5",
-      "source": "TradingView",
-      "pubDate": "2026-11-30T13:30:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-04T11:03:13.473268+00:00"
-    },
-    {
-      "title": "Graphite Design’s new Tour AD F-Series fairway wood shafts - GolfWRX",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRkVpci1yLUp1MEtYZnVtZDljTzRPb25jZ0cxc2ZtZHZadDl2aW1tQk1aaE8xa01zMGloS0xvbmRId3J5VUVESUk2bS1QcnJHWERsUEdWcDJEakJ0RTdDOWF6dFRHd2hyVHB4TllQdG55NnJLeWpPQ3c0ZGtWNm9sTFdrckx2LVY2dlBWcXVB?oc=5",
-      "source": "GolfWRX",
-      "pubDate": "2026-11-30T13:23:46+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "Manganese X Energy releases PFS showing US$1.03B NPV for Battery Hill project - Proactive financial news",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOenFSNWxVak1lYWZ0Q3BhNFV5ZmpFYlNXTFFVWExPZ3Z6ck5oUXBCNjFGYWJZMUVyZ1dHUTBRSUpGUlhOa2ZzajJBVXJCeEpoNVNQTGc4aE1TWjFUb3dvVFV6VWc4blRZSldMTWYzaXVJMElTSmhJUFhZT2g0bWxDMW5zcFFES2ZXRnVFbEQzdENWa1lDckNnU2tfS2lPbk1EU3Vvdnp6OHZZa2pkSDJNYk9ic1JxblZzN2pUVHk5WDlQa2hQYURiNXRlZWRHQ1lqNS1tdWZwMUhibGQzN2ZZeWZn?oc=5",
-      "source": "Proactive financial news",
-      "pubDate": "2026-11-30T13:15:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "EU regulators extend review of MMG bid for Anglo American's Brazilian nickel assets - Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlhiZUkwUF9CMHEyOW5rMzJoaVBObXIzTVlaazJMZGZ1eVRXdDcxQWNfcW04SXQyR3pxUWplRGpKZVFGY1BjVEU3ZXJLcU51dkxqWFQwbmhEV3NrQmdtNTZYQUZ1bDFyRVdPZENGZDJGdmwzY0xSdEpGSmlHeHlVVWw1U25ZYmREZDBwVXR3?oc=5",
-      "source": "Traders Union",
-      "pubDate": "2026-11-30T13:13:37+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "Atlas Critical Minerals Announces 70% Increase in Malacacheta Graphite Resource to 41.2 Million Tonnes and Updated Mineral Resource Estimate - Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWWdnaldxaklyM19BQW1DQm1ROFdTT19uN1BiME1yWjZXSWxUbm5RelMwd3FxTGh1bXpDU3owb0NPSldEU0ZmbENJMUtxWDMtSkdtT1U5QVh0VW45VHhDZFpKTTl6Q1dnOVkyOFlSUk5KX0hDRFB0OEJlQmFwOVRhcVRnNmN2RkJfWkxsSzdoTUlrU3FXeTdpWVlubnNwM1ZZdGY2b2ZsRTM1SWhVNDNKWW9kV2R2MnUwaTNPWVhxdUlBV1FNSEx1cldzUDlLODVRWEVGQ0hoSS0tWnBpOVkyQUZJVjBOYUkyMmw4M3dIRk94Y3psRmFXMXFlSmVyVkRYdXItcFFON3VmQQ?oc=5",
-      "source": "Quiver Quantitative",
-      "pubDate": "2026-11-30T13:13:00+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "What Does a 52-Week Low Mean for Trek Metals (ASX:TKM) After Its Kuro Manganese Drilling? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ2hsaGUwRWdoM3d6S29QYXNTSXN5eGcxTUh6UVJkNF9BMmViVF80Q05uWkdxZk94VHRLZ01EVHZweFcxV2VhLXVuTDRXQ2xGV1QtelVwMDhfaURnSm1NTlFNbGZ0U2RTUEhkbUJfMjE2Wl9uV3B6SlJ6Y3VMNFppT1I5SV9Zc1lQZ28zTWhxQk5ZbGhsamgxZkZER3NKMjd5NDdjUHZHQ2p4cngwMHR1eE42dm11dTBlaXFzMg?oc=5",
-      "source": "Kalkine",
-      "pubDate": "2026-11-30T13:11:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "Ultrathin Titania Shells Enable Transmission X-Ray Studies of Cobalt Catalysts - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQakRvQnF4SklCN1g1R19ienJSOThRVVFjTWhBTzdRdHFOLXNmRUN2Uzh1N0RuakNnXzd4cWR4ak1yUzRzSFFpcjdfS2l3Z3FQdmJwRTM1N05JMXNadUhtSWtYREp1NXk2M3Zacm14cWFoY0piRmRmQ1JEaFZrTU5YcXJJNFVPbjhqVTFPQk5qeGExbFVPSVNjNmV3Yl9UVHNISXNDT053?oc=5",
-      "source": "Bioengineer.org",
-      "pubDate": "2026-11-30T13:09:14+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [
-        {
-          "label": "촉매·정유",
-          "evidence": "Catalyst"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "우미건설, ‘구리갈매역세권 우미린 더 시그니처’ 12월 분양 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zMlFIZXhRZ19HUkY2T3JySzZ4RWRXQm1wNmI3RXJWWkd5VG5PZWtZZzRRTEJrakp6LUQ4LWNYc3A4MVBGRmpScmd2M2J2cVMtcFZaLWd2aWJsZw?oc=5",
-      "source": "한국경제",
-      "pubDate": "2026-11-30T13:09:00+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "South32 loads first manganese shipment through East London - Freight News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakVYYTV5RVppU1Q3MVhNa0pFQmJ1eWdtT01teGpNYXY5UVlVNjlEcXY5ZE1YY3JsMW02bU5rbFQ5emhveHhxSWY5aTNFNjhrdjdwaURpanlJU3cwdjVsWlJwSnd2cTVEeGdqcXYtbGVxQWJOMURpdEw2UnFnYnpIWGN1blBydW4wSzNDTXZYMVdrWWdkUkg4?oc=5",
-      "source": "Freight News",
-      "pubDate": "2026-11-30T13:07:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Atlas Critical Minerals Corporation Reports Updated Mineral Resource Estimate for Malacacheta Graphite Project - www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdFVvSExVMFVzVHI2bF9OZ1VIU2NrZlI4QTRYVDR4T19vRk11WXI4ejZFVFhEYVB4MWo5NWVneGxocURVbnYtZ0l6UDJtRFZTZ2dINlBjeTF4Wlk5ZjZpeXVsQTZoelR1VS1fUl90THhtZEk1SEVUNldUSFpIV2NQM0dLbEtpamxmTkh6TU1KV3Mzc0RsOUtDdDNfa0lpcm1IRnlfSFhGY1I0Q0xhM1lDbnVYR083cEh4cEtHT0xqalFoVGlETFJvT1d5RTB3bEREZWFWa1lzUG5lTHFaZ3BnbUNhLVNBWnRY?oc=5",
-      "source": "www.marketscreener.com",
-      "pubDate": "2026-11-30T13:01:00+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-06T03:15:06.635674+00:00"
-    },
-    {
-      "title": "Manganese X Energy PFS outlines US$1.05B NPV for Battery Hill project in New Brunswick - Proactive financial news",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQWhfUXVwNExHR1JGd2Mxd0ozRU8xdld5UVRQQ0htYWJFS1A2a3BIbzdSMjFPMm9PWDNBYndiQUhpNkJFbE10ck4zTzhiU1Y3UWJGSGRZVVVhektHRUlCYlRCNEZxZTc5MUVpVDZrNWdaYm5BdGlCaGo2U0Nnb1B2d2c3S2NyeHJKRFI5cjVBeWZXWU5hNzZBcy1RbW9PUHV1cFlrUVBnTEQzb19sMzgtazF1V2k0dFQwU3NqR1dINEplRnByUjlKMlkxdUlhaDJSbUw3aU95d2szWVhCZkdNYQ?oc=5",
-      "source": "Proactive financial news",
-      "pubDate": "2026-11-30T12:50:48+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "ALD / SOMC makes TiO2 accessible for transmission X-ray absorption spectroscopy - EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6T3lsa2E1MTkycmFfV1hQQk5XdDdwN3BzUXp5Vy1vaDlkb2FjZ3NTSHdKV1d0LU5vcENNZnFhS0lZbzdKSWRUdUFnaVYydTNubjQxV3FUd1g0dzda?oc=5",
-      "source": "EurekAlert!",
-      "pubDate": "2026-11-30T12:50:43+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-05T03:38:52.112574+00:00"
-    },
-    {
-      "title": "「AI로 여는 배움, 함께 나누는 성장」 경기도구리남양주교육지원청, AI·디지털 교육체험 및 성과나눔 개최 - 일간투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kOHRzVnJ0MkdJd2RnSW4zNmo3Tkt0bGNUMW9MaTQ2YVpMRE5wb2tRRHlsTTRNUTBYQzFGSl9GRFlabU9DTVlYdGlrNmJlc2hOVVUwUHlvSTF1WWtXTm00dG5jNEQ2Zmc4UGpZ?oc=5",
-      "source": "일간투데이",
-      "pubDate": "2026-11-30T12:48:13+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Europe postpones decision on sale of Anglo American’s US$500mn nickel assets in Brazil to China’s MMG - BNamericas",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGZnam5WQWotSlI4SVBpLU1FVmNYc3NfV2R4eFpXUHdyVlItRkdNVnlySW1rS29nWE80Z0R3QnR5QloySUtPRWlmUk1DeFpsLU9JNW9ZZl9nbTNTSzQxSkI0YWZGTmx5b2FoblZXYU9OTGRLQUs1ZWRsS2JtS1BnRXhqYk9Oek5lUnpnd2FvR3Y1S1lRLVlWVlk1RkNSRUhWOTlxN01naEdTNmRFaEdEbkZHZnU3WnJBcjl4Qml0b0xubDJyeUxEVGxISEp2Zw?oc=5",
-      "source": "BNamericas",
-      "pubDate": "2026-11-30T12:38:16+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "LG엔솔, 4300억 수주 이어 폴란드서 가정용 ESS 양산 출격 - 한국신용신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2M044d2JidlV0UEF0MG9lTEtPM1NSUlVuUmxOcGtKLVNQR21DdFM0V3JuNFhXN0JkMXVkV0VoOFAyVGJvNWZySGg2UTJuU1ZFbHFOdXlHQWpzWGhtdU8zR2swRGdLQTM5ZmI4?oc=5",
-      "source": "한국신용신문",
-      "pubDate": "2026-11-30T12:30:00+00:00",
-      "mineralIds": [
-        "co",
-        "mn"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "구리시, ‘손끝으로 피어나는 구리 RAS!’ 성장 나눔 전시·체험전 성황리에 마무리 - 국민기자뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54bXNma3M4WVJWM3M4dGpOQ0NoLTUtQ0drV0s0ZlJ5RWtnaHk2djQzRXE5a1ppcHdyVmh6c0JGVk80d2JQaUJ1X3FRenBaSW5aRmJ1bDk5OHhiaEdGQlN2TDNKazlzclHSAWdBVV95cUxOeG1zZmtzOFlSVjNzOHRqTkNDaC01LUNHa1dLNGZSeUVrZ2h5NnY0M0VxOWtaaXB3clZoenNCRlZPNHdiUGlCdV9xUXpwWkluWkZidWw5OTh4YmhHRkJTdkwzSms5c3JR?oc=5",
-      "source": "국민기자뉴스",
-      "pubDate": "2026-11-30T12:26:22+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "E-Power Resources Inc. (CN:EPR) Posts Gains as Market Attention Shifts to Graphite Exploration - kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ2xVNExwVjJMRDF0bFdXWEZCd1d4d1M0VHRadDlIMFlEQUZJdVAyaU9fS0JwdGphdURtMXJQbktUMjMwdHMxOEhkS0lYRFNVbld2dnp6NGpqaEFaWlZBTldSRm9qYktHOWRkTnc2X3owTVZidjU4YS1UajV2TG9NcXRwLTVaU010OUxfM1dRM3V3ZnFXUDNJVWwwX25BQ1lmRUdVV2pxTVBNZGxldG5ueURJSTBCRWVMbkFqV1ZB?oc=5",
-      "source": "kalkine.ca",
-      "pubDate": "2026-11-30T12:26:00+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "Can Talga Group (ASX:TLG) Turn Japanese Interest Into Graphite Anode Supply Contracts? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWno0Njl4OHI5UDdVMWo4T0xyNnBHTnRnMnhlWURQVzl5cXpGckc2QWc2b0d5cHlaaWRJUG56Qlg5dEo5YWlnS2thM3R4WUIyMjBvQjlKYXZ3RTFQZkxVeHl6R05CVHZlRXNzUGpYSk1HRlB0MmdWQTkzZTRxWk9rODNCWjRqZzZrVzlQRHhYYXJpVWZ5OWd5ZVJubzZUUU1rOXdoSFQzeHlFZTNSOW1nbHJXU1JXaUNoc3FVVGRoTQ?oc=5",
-      "source": "Kalkine",
-      "pubDate": "2026-11-30T12:20:00+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Anode"
-        }
-      ],
-      "stages": [
-        {
-          "label": "소재",
-          "evidence": "Anode"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "What Happens to the Graphite Sale by LE Minerals (ASX:LEL) at the MBM Offer Deadline? - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbnJWaUR5QWR4a0c3OV9kblZoUnAyOEhaTUpqdVh4QURZRHJjbUdzMlB3RTY4RnVKV0ZCbnR4VGU2VFBYRzc0eGU3am14WFFoWjNUelM1QVFTRkd5X2hpdnIzaV93WTgxTDV4TTIyaFAzRHg5YkpWdFpTUkJNcjZjbUp4ZkNIZ19mS1hZN2xUM3lhVmx1SXJhaHJyN2FSS01mUXhmVGNsaXRtS29xelJ6dThEV3Fnd2c?oc=5",
-      "source": "Kalkine",
-      "pubDate": "2026-11-30T12:20:00+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-08T07:43:30.208724+00:00"
-    },
-    {
-      "title": "사찰 지붕까지 뜯겼다…구리 가격 오르자 日 잇단 도난에 몸살 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45T0xER3g2eFpMT0QzTnlQZi16NmtuQzlMV2VOTHZSbzN5bnIzNVF1X21iSW5kdF9zVHhjTWJVTDJUdXNId3JLTWszbnM4Q2Z0X1E0TmgyWW5IQQ?oc=5",
-      "source": "한국경제",
-      "pubDate": "2026-11-30T12:19:57+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Congo Cobalt Export Halt Splits Funds With Metals And Mining Exposure - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUllYWG9OUkJ0NHdxWm0xSWp3WFZTcllsQkVJZW9wRlA0dXVtdGttOUtPYzlDLUE1ekYtUENPUERaQUJyZjNTZnJVUVZwSnZOSWlLUG5xNnk5VExwblN4TVhFblF5Q2VFbVkyZ2F5U0lrcmRmS0pRaTYzUUZsOFdJcC1uRF92WFNFUHhzQW1GQUxjMm8tMy1tdUxKNURXbFNuVjhsMFh2X21rV05Q0gGyAUFVX3lxTE9aTE1vTWMzYjBwYnRhS1ZzNmQzQkxEVHNtc21zTVdkZlZ1LWt3c0JoVU1acmhWNHVfd3htUzBqT3Fybnp4MmNyTkRQMWVKZTlibUl2aDRpdjNucms1eDhYbmItaVdsV1h5enhvN3dGbXNkRlFIdTZwdjVuWmEzbi1sZzZ3NXJ6SFBpUE9zWDM2RTNWcDRDa1N2M1pRY1haUEJGRkJHR0Zmc0ljUXJxZ2NIT0E?oc=5",
-      "source": "Simply Wall St",
-      "pubDate": "2026-11-30T12:11:20+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "Mining"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "Paying a Premium Rather Than Closing the Gap: Hard Constraints on Restructuring the Ex-China Heavy Rare Earth Supply Chain [SMM Analysis] - Shanghai Metals Market",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOd3djUjFoMXBPdmNfTi1DX2xLbW5sdGsyT2lZcFVYT2lWdF9YcWVBWXNNaTNEbGRtYWRBTUdhZHVyZl9MOTQ5bjdWRUtGSmdPWThwd0ZfazlwV0dHaDBGQTktNllGU3NtcVIyV0V2RExXc1dRbjRVdTRiTmdISGhTeFRSNHJEbHNib05UVVVuSDJ0TzZaWHZGbzctRl9QSnBBSnA3MDJGNFd1UjlZRVhTcDdFSW5URGRiMEVfbFlUVnBRYlZKNUcxQkxLNHpNS3VGX2o3SjlEV0ZxdEMwMnFKNjF0UnpOcE9qZGdOa0ZpRDRaWEhMTUstM3J0T1k0dmUzVFNQRmhUNTl6RHE5MjVSTHhPeVdyb3piY3Y1MEdfR3RjTS1oUERjM2JiUUZQLXZzcGo0?oc=5",
-      "source": "Shanghai Metals Market",
-      "pubDate": "2026-11-30T12:05:00+00:00",
-      "mineralIds": [
-        "ree"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-06T03:15:06.635674+00:00"
-    },
-    {
-      "title": "Photonic Chips Enable Amplifiers, Lasers, Oscillators - Quantum Zeitgeist",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2TnZ6MmtPR0JkZTVLM2tJVzVWZXhsd2hWU0xnZEtrWUlaRTNtaEpXLVVNNWZIbnk4WExvT2xLa2FGVDJPSzU5M1QyTF90aWg0cmQtdzZsWC16eXYxVjNJaGVoZmVkTk02S3JpQWNuUDFjcUZCRjNOcTRoREVSdw?oc=5",
-      "source": "Quantum Zeitgeist",
-      "pubDate": "2026-11-30T12:03:13+00:00",
-      "mineralIds": [
-        "ree"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "18 Best Arc’teryx Jackets for Men - ldnfashion",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FTVNVVjhfR3JoZFhsR3NaMjR3S0JOV20wLWlQSHBnYXY4aHNETGVZckY3blZRTlQ4MEc2SmJpbS1zN3dRekZQUHRxRHhZMVpzUmdCdzMtQk1ZdFFvbE1nRV8wclhnQ3lDYmMyVW9xX3FMQlhO?oc=5",
-      "source": "ldnfashion",
-      "pubDate": "2026-11-30T12:00:46+00:00",
-      "mineralIds": [
-        "lree"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-04T11:03:13.473268+00:00"
-    },
-    {
-      "title": "RETRANSMISSION: Manganese X Energy Announces Battery Hill Pre-Feasibility Study with US$1.03 Billion After-Tax NPV10%, 39% After-Tax IRR and 2.5-Year Payback - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPc01URnY3cEZRVjJROVMxSi0wV09Mdy1tMC1ORWZLaUE0NUVVRlNGT2haOHlhRU9HVThnZ0hSejZwbnVGTW9LbnQ2V2FfcFlNTW5fNE1XYURDWkE3aEtCdURwTmdoNEV5Mzc4aFhXbUtfc2VjdGZZLVBJeE9GLWJlN0tWYW1yYmNFVDJUaG8tOHQ0bEc3TXB3NUlVMHFXZEVaTEtvSTFXSEhCa1JPbTBKazZ1cE1xUXY2RG1MSzBXdFZaSGhPekRWTHU2WEVVdXd4LXBxYVRxOXJ5dXFOTUN6WUxxWXYzZTFZN1VQRUVxWXRSUTgwNWtKcXB2UHFKNFQwMGFUSGNnaEJpVjl4SmFENEg5Uk5sc0t0XzBVWWN4dGxTYWs5anhiSlpUUGVOd2p5Mlc1VEFoTXlYQThhLVFyalZyb1NJbjF0NGlETTc5dUdIY2M?oc=5",
-      "source": "The Globe and Mail",
-      "pubDate": "2026-11-30T12:00:29+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Manganese X Energy Corp. (MN) Projects $1.03B NPV and 39% IRR for Battery Hill - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2FGVzI0VnZWRHM0dk1hZmpmUUlNWVpGUk53Szl6UTJrRUc4UlF6cEZoOWJOT3lsYjdQVXN5NDYtN09vLW43M0pIWlUzTDRvaWFCWnUteGVvVW1Wd3dmUXAxYi1ESTFqckJlc2k1MVFjOXFaTmp1eDJtWFd5ZFZNRlhRNW1YWUhrWjZTS1FVc01sZVZBV0ZYTmgwUHE3dDdIZ2p6Q083LVQyR1k2dm8teFZiV0RsaWxLYmVRdGNOLUJ3SWRYWG1HallJTDdxV2V5?oc=5",
-      "source": "TradingView",
-      "pubDate": "2026-11-30T12:00:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "Battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "NOA Lithium Announces Warrant Exercises Under the Warrant Incentive Program - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMm14d2ZMcG5zMWJjRnhfd0t6bDRMUjV3ZkJnaXJuUl9ZZlFiQTFVVlQybTV4bFR3MFBibVpMT0NGcC1CbTNrVWViSnJwWUN2d09SVHRDcVJBQ1podFZIU1BzU1lRTnpBRFdkQkVzNU5OS3pZRGdUel9OaWEtU204cW05anpGV0NJSlh3SmpfSkkzby1vay1zN2NjWDUwY3JmQkJ3U2lUNGlBdzJsQV90bmxEU3ZsdEVYT0FXMWpjbmNyOVhNSGE5WTBtTThpaWR1?oc=5",
-      "source": "TradingView",
-      "pubDate": "2026-11-30T12:00:00+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Lithium X2 Announces Trinity Consultants to Lead Mine Permitting for the Nevada North Lithium Project - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3RTekNoQXlOQW1wU3JoSUM2cGpYRVNLYWN1eWhmZFFieWlWUk5ORHZqQ09JeVBRSy03Ti1YV0ZOQzdhVVYwbWU2S28wY2NLcVNEYVRXM3l4X1M3Um93eWh1SjFGN1JWZTBkWkdSbW1ZaDRKVFlfZjZWb1Zkc3c3NEVPUG9WZlNxdmpzUVdKX3Nmc1k?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "pubDate": "2026-11-30T12:00:00+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "Mine"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "A manganese project is projected to mine for 38 years, then process stockpiled ore for 64 more. - Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb0dRallMaGk3cUlCQktsakJQRjZMSW82NEgxc3A3NHJUQWJJWEVBLVlvM1QtREpINHJkNDZfMzBiTmRBVnJiY1JMQzZ6Wnc3eWJKN0oyT3Z3OEJKQnhEc3hQYndsZ25fa3NVQVlzYnRrY0dHNHhZN2lxYklUSTFyc2dVX1FFQUdla1dOV05wdmRmWEExTkZCZDhzSmktZWNsUVRFUjY1RDJaaV9sc3lMMG96ZjNWcm8?oc=5",
-      "source": "Stock Titan",
-      "pubDate": "2026-11-30T12:00:00+00:00",
-      "mineralIds": [
-        "mn"
-      ],
-      "markets": [],
-      "stages": [
-        {
-          "label": "채굴",
-          "evidence": "mine"
-        }
-      ],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "NOA Lithium Announces Warrant Exercises Under the Warrant Incentive Program - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEdmdlJkX25NRkhLUFdZZWNNd3pyYkhSMDlXdGxqR21sdmdHRENmc3F0NmlwZ19CaXZjSTRGdk1XV3YxdlczN3ppT3htWXhoWmZWZ3oyRXJoaUkxMkNDdkZ2NXIzNFZBT2ZIeW5Dd3ZqUFkyTGhwaXdqTktzLUlpZmcxeFYtQlBuVzJyZ3F3bHFNVXRoUzFNQjNSUXlJTGgxMUhudWtWVQ?oc=5",
-      "source": "Yahoo Finance",
-      "pubDate": "2026-11-30T12:00:00+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-06T03:15:06.635674+00:00"
-    },
-    {
-      "title": "[12월1일자] 비즈니스포스트 아침의 주요기사 - 비즈니스포스트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzd1ZSNzhMVlJKdVhXZnhCYXNJN3VrNDdLQncxQkJtZkRUR01USXhCc0d2c0ttOHZmZmJMUjg5dVZvbFR4ZTRUSVlqb0l6c0dsY255MG9ILThjUERveno4NzdtWThkbGFUMEJ2MnQ5b2psRGc?oc=5",
-      "source": "비즈니스포스트",
-      "pubDate": "2026-11-30T11:57:23+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-02T17:27:40.043042+00:00"
-    },
-    {
-      "title": "Lithium Price Volatility: 4 Stocks With Long-Term Potential - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDNDZTI2TnExUkcxTEtaaFRHWGhHaHVIVTAyYk5lRGtpWmtoLVFoMHdLMTgxaEI4NGVyWDRzMmdmR18tZEVfNklkMlZpUDZXZExuRkRWYS1ENnlWb3ltY0c2TUVIQVo2ODVkaTRwcGxQUjFOTUY4VFNrUmhPY3hrVWZfem1zaExQMm1uQVVyaXBpeklqVkVKRkthZkhQeTA?oc=5",
-      "source": "Yahoo Finance",
-      "pubDate": "2026-11-30T11:57:00+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "구리시, ‘손끝으로 피어나는 구리 RAS!’ 성장 나눔 전시·체험전 성황리에 마무리 - 일간투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ya0VyWmtlYjQ0RDNyOHI1UDhIV0hKUTlBeVI1UlB1RlZFeTQzTUt3UzV6NGUyVEEzdXpWQVhNMk00WEFKQjBzMVk5NTZtRFRRdWhJcy1xQ3kybUJGMkduWThfWTN4eVEwVkE4?oc=5",
-      "source": "일간투데이",
-      "pubDate": "2026-11-30T11:56:45+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "구리시, 구리광장 성탄 트리 점등… 시민과 따뜻한 연말의 시작 알려 - 일간투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBydjlPanpWWXBrWnBzcWU0LWhzN0dETlFhWDRlMlMydjV6TzJZWTNOT08wNVRwa1QtYU9ZVFI2c3YxSHRFdndtQ3pGMW5FeXotbm1mX0JaMjRzT3k0X05RVDRrS2RsU1Vpc3E0?oc=5",
-      "source": "일간투데이",
-      "pubDate": "2026-11-30T11:56:45+00:00",
-      "mineralIds": [
-        "cu"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Taganito HPAL Nickel Corporation and Coral Bay Nickel Corporation Receive Four Awards from the Philippine Government - markets.businessinsider.com",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORHhaTWhZYmZ5bG5TbWhZXzZYTERPdS0zUzd0Y2ZGaGNIYkQ2YVE1QUoxVW5kMUlKZDQ2VlQ1ZlpWREVhd2pqZHNkLVhDb2dhbUlGaWRlZHhOeHhXV1hLSGROdUxXUGRvTjVPYWJOUmRBYmtfdHFtRXJEb3JYVHFKRklaeG5kLWRSWDZQUlhIWmFiUjVJRWpPY2lvREIyRGZGblVxWXZuWHJqWUFydGVlanNqdFFwZ0JtdUpRMW50Z1A5bE52VlNzaVpuLXZjOFE0d2VIamlocEN4LXRXNzFyVnVOZ2xYaXUyTHQwWVlDNTVIV2ZCUmpHT3loLXhpNFZ1Q3FHOTFn?oc=5",
-      "source": "markets.businessinsider.com",
-      "pubDate": "2026-11-30T11:41:24+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Nickel launches car insurance with Flitter - Coverager",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGbVJRR2I0d3pMeHcyWENQc0dObWo3bkdoeGE1TEo4djg4cjhoMHB3QlF2SnlFZnpmMmxOTHdRM0JCbDJuMFAwR0J2V3gzQllCRHBaWkRPVVdfTWlGdk9KNUxqdl8tb2FERHlDQUxWQzFmZVE?oc=5",
-      "source": "Coverager",
-      "pubDate": "2026-11-30T11:33:25+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "World's biggest producer Congo suspends export of cobalt cri... - seMissourian",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2pJbTBVNkhpQkxBT3huc01yUXAzYWY0bzhLS2tWWFFvaHVWaXNFZmdRbVpZWUJPQVJwMmVQek9USUxuOU9fNEtzVGNaRUpOdUZJa19ZaHlWZlFSb29qemIxLTk3R3UtT3ZpRTdYUzZtNkRNWWlFRjk0SG9JRTlfR3ZTejhqME5MNHJfOWVkMktrMlRlN2EtSHdBbGNFYzBlVmVlQ1cwbmI0WVhWXzA3QmJEWG11dDlhaEt0bWhkQ1lscFR0N29wdURjRDFJZ3BlTEJraDB3?oc=5",
-      "source": "seMissourian",
-      "pubDate": "2026-11-30T11:27:08+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "World's biggest producer Congo suspends export of cobalt critical for rechargeable batteries - Temple Daily Telegram",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckRtNXlBVktDQ3VlWUUxMjNmSGE1VkhmaFRnajdvOF9LYzJac1VHY1FpRE8tLXZBdHFPcXlJaHB0cDlVTVVvdmhfLUg4c04zM3U2LWpUdmtocFdlSUdneURza2tQNXJBSWxsZnRIZ3FrbUo5eHVhWHVrV1dWQkQtZnVkY2t2b2stbDg2Um51aG94WnE1N2c?oc=5",
-      "source": "Temple Daily Telegram",
-      "pubDate": "2026-11-30T11:17:28+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "batteries"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "World's biggest producer Congo suspends export of cobalt critical for rechargeable batteries - New Castle News",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPY2lRN1I2Q3Exa1V0Qy1BUmpWOGoxaFpzak5yQWZ4RHBiM2EwcVNDSkNObGdZY01jcXBSRHJoRS1pcVpCNWZCN2s1Tk5HblpFQk43S0hNcC0yMGtqUUxrRk94UWVFd25SYmdUaG9PdVFVMV8wdTI4Rjd2Sk45RWhPd1Vib1JWaE1uSDUxWndOOGRCWWV6T2tXYWJWRGJFSlFlQWVaS0l5UlIyeVp2Vmg4Q1JtY2JURWMzY2dkYlE5eXhfQnNmeTlHT3ZOWWFSdFR5Mjk3dGRhakxHUEhzLXZyT3I1UTdfTE84R1g3eUMyam9Od1dURmtoSWJOSG82LVIzZVJIbkFQeXRiNi1BTVlnSGxR?oc=5",
-      "source": "New Castle News",
-      "pubDate": "2026-11-30T11:17:28+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "batteries"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-04T11:03:13.473268+00:00"
-    },
-    {
-      "title": "World’s biggest producer Congo suspends export of cobalt critical for rechargeable batteries - AP News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5",
-      "source": "AP News",
-      "pubDate": "2026-11-30T11:17:00+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "batteries"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Atlantic Lithium's Takeover by Zhejiang Huayou Cobalt Secures Nod from ECOWAS Authority - www.marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObUVWcm5GUDVWaUlUdEc5Nk1oS2thYnFGeTNsYmpISmNlaWxiN2NEc2FNU245b05VaGtOVi02TjdYczdWRVlJVUQ0ck9VNDZBNjFqcmtKUGlyQWtCZk5hWlNiWXBzUzJUTmRlWmltNmZFcEI5WUhEUm5Dd2k2WENKX2RGbXpZcWxDUzRRNm5RQ2hLNndaV21BNDlUeDJWWjlDTzZkbjZPNE9BQkZ6SzRFc1lQOVZtX0VKUEdqLXlFVWJndFptSDZMUXlBQ2drSWRtdXhnOXJRaw?oc=5",
-      "source": "www.marketscreener.com",
-      "pubDate": "2026-11-30T11:11:31+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-05T03:38:52.112574+00:00"
-    },
-    {
-      "title": "DR Congo halts cobalt shipments, raising concerns over global battery supplies - Latest news from Azerbaijan",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSDRtYVpSdjFoTl9VRUlEWHdFanBXNU80dkhvMGxjZWhCT25UTkt5alFWN09fcmY3ck01NVRwM1RSUllQQ1M0R29QREtuWW9taGtvOE9JeFBsQXFfbnNPLWhtV2x5RlAtLW9DLW9QakFFS1Z1a2UtaTREb2h1dF9QU0Vtcy0xLXdLZVI4ZEVXNkZhRzFmSmktVUV5M3pZLVU?oc=5",
-      "source": "Latest news from Azerbaijan",
-      "pubDate": "2026-11-30T11:10:25+00:00",
-      "mineralIds": [
-        "co"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "battery"
-        }
-      ],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-03T21:33:16.057731+00:00"
-    },
-    {
-      "title": "Advanced Carbon Materials Market to Reach US$43.06 Billion - openPR.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTIxMi1GOEhlRVIwYUhUUFBkUnZhb2V2ZVFUNndWb2lWNnA4Y3NoSU5OTXZXYkVOWDE1Y21YU2pYM1RtREpWUmZRdWdfVF9lVy1DVFN2cE1rZm52c0YydFFCNjFkTmVwMzhkamJGcjBTbUFJSXNNamhQOEZqSjk2T1V6STJfS3JaRWxKbDhJcWRhcWZ3NktDWll3?oc=5",
-      "source": "openPR.com",
-      "pubDate": "2026-11-30T11:10:10+00:00",
-      "mineralIds": [
-        "graphite"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
-    },
-    {
-      "title": "Corporate takeovers of mobile home parks in NC are stretching budgets of low-income residents - NC Newsline",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnEzbjhjSGRXeEo2NzVlNzVrZXFiYTJua0RIV2FCOXZ3YU5XX1NEMDJhbTVTcjlGQjJVZmNXS3MzZzRLdEtQNF9nS1M1VkwtdkpYZXlDN0NrX3ZpcldCWXdPM2ZtUER0c01mbkM3NElTdlpTVjAxRVpMaW1FbjNfSDNhR2g1NWg2SkJyeVphOW9iQmlVanRMNl85RkpuM3FfS0hFRmhMQ081WkI4ZE8xb0lLMGM3UVRwNzBfaWhlcHBHYWhzUDlj?oc=5",
-      "source": "NC Newsline",
-      "pubDate": "2026-11-30T11:07:31+00:00",
-      "mineralIds": [
-        "ni"
-      ],
-      "markets": [],
-      "stages": [],
-      "classificationBasis": "제목 키워드 · 검색 광물 기준",
-      "firstSeenAt": "2026-12-12T11:51:18.962881+00:00"
-    },
-    {
-      "title": "Dec. 1 rule change: Lithium-ion batteries banned from NC household bins - WPDE",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3JqUEc0NjNkNFgyZVp4VkNfVmlHVmpUVlRtYk52Y2tkbTA0UE5QNndSODNNdkNoNFJBTndRYjZZbUlzbHdxZHJScEZVeDZPUDFxVTVTYk83eFRKR3luazBMMHpHSTVkQkVaRFBpc0V1UU5DSEZMS1NDeThRZFBrVVZoa2N3WlNFUFRodmtMX19LRnhJQXJaRjJsNXRSYlk4cEYxQXNOaHRKcnBQa2laakZaVFRKbHlEQnlaZFV6Yk1KaDg?oc=5",
-      "source": "WPDE",
-      "pubDate": "2026-11-30T11:00:35+00:00",
-      "mineralIds": [
-        "li"
-      ],
-      "markets": [
-        {
-          "label": "배터리",
-          "evidence": "batteries"
-        }
-      ],
-      "stages": [],
       "classificationBasis": "제목 키워드 · 검색 광물 기준",
       "firstSeenAt": "2026-12-01T10:55:26.800737+00:00"
     }
